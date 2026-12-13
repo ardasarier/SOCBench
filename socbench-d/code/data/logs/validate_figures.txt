@@ -1,0 +1,146 @@
+
+====================================================================================================
+A/B. Budget construction and content, per instance
+====================================================================================================
+
+instance 1: 110 queries, mean budget 1626 tokens (recount 1626, as joined in the prompt 1626)
+  condition        n same ref  over  tok/B joined/B  recount  prefix  depth retr.rec  recomp  content
+  rule           110     True     0  0.959    0.961        0     110   16.3    0.751   0.751  responses kept in 0/1792, requestBody 695 (raw: 443/1100)
+  raw k=20       110     True     0  2.011    2.011        0     110   20.0    0.803   0.803  raw chunks identical to retrieval: 110/110 start with the reference
+  AttentionRAG   110     True     0  0.979    0.980        0     110   26.4    0.878   0.878  
+  fixed hint     110     True     0  0.955    0.956        0     110   34.4    0.949   0.949  
+  identity       110     True     0  0.972    0.972        0     110   42.0    0.976   0.976  parameters/requestBody/responses found 0x in 4621 chunks
+  no context     110     True     0  0.000    0.000        0     110    0.0    0.000   0.000  non-empty contexts: 0
+  raw k=10 retrieval recall from socbenchd_1_k10_all_noanchor_reqschema_n110.json: 0.632
+
+instance 2: 110 queries, mean budget 1636 tokens (recount 1636, as joined in the prompt 1636)
+  condition        n same ref  over  tok/B joined/B  recount  prefix  depth retr.rec  recomp  content
+    rule chunk with 'responses': ...'n": {"schema": {"type": "object", "properties": {"questionnaireId": {"type": "string", "description": "The unique identifier of the questionnaire."}, "responses": {"type": "array", "description": "Patient responses to the question'...
+  rule           110     True     0  0.960    0.962        0     110   16.6    0.815   0.815  responses kept in 1/1831, requestBody 687 (raw: 412/1100)
+  raw k=20       110     True     0  1.989    1.989        0     110   20.0    0.853   0.853  raw chunks identical to retrieval: 110/110 start with the reference
+  AttentionRAG   110     True     0  0.980    0.981        0     110   26.3    0.906   0.906  
+  fixed hint     110     True     0  0.960    0.961        0     110   34.8    0.950   0.950  
+  identity       110     True     0  0.977    0.977        0     110   42.1    0.981   0.981  parameters/requestBody/responses found 0x in 4632 chunks
+  no context     110     True     0  0.000    0.000        0     110    0.0    0.000   0.000  non-empty contexts: 0
+
+instance 3: 110 queries, mean budget 1565 tokens (recount 1565, as joined in the prompt 1565)
+  condition        n same ref  over  tok/B joined/B  recount  prefix  depth retr.rec  recomp  content
+  rule           110     True     0  0.957    0.960        0     110   16.6    0.790   0.790  responses kept in 0/1825, requestBody 604 (raw: 379/1100)
+  raw k=20       110     True     0  2.005    2.005        0     110   20.0    0.844   0.844  raw chunks identical to retrieval: 110/110 start with the reference
+  AttentionRAG   110     True     0  0.977    0.979        0     110   25.6    0.908   0.908  
+  fixed hint     110     True     0  0.966    0.967        0     110   34.0    0.955   0.955  
+  identity       110     True     0  0.974    0.974        0     110   40.9    0.988   0.988  parameters/requestBody/responses found 0x in 4503 chunks
+  no context     110     True     0  0.000    0.000        0     110    0.0    0.000   0.000  non-empty contexts: 0
+
+instance 4: 110 queries, mean budget 1483 tokens (recount 1483, as joined in the prompt 1483)
+  condition        n same ref  over  tok/B joined/B  recount  prefix  depth retr.rec  recomp  content
+  rule           110     True     0  0.962    0.965        0     110   16.4    0.791   0.791  responses kept in 0/1804, requestBody 567 (raw: 351/1100)
+  raw k=20       110     True     0  2.046    2.046        0     110   20.0    0.847   0.847  raw chunks identical to retrieval: 110/110 start with the reference
+  AttentionRAG   110     True     0  0.980    0.981        0     110   24.3    0.866   0.866  
+  fixed hint     110     True     0  0.967    0.968        0     110   32.9    0.952   0.952  
+  identity       110     True     0  0.980    0.980        0     110   38.8    0.976   0.976  parameters/requestBody/responses found 0x in 4273 chunks
+  no context     110     True     0  0.000    0.000        0     110    0.0    0.000   0.000  non-empty contexts: 0
+
+instance 5: 110 queries, mean budget 1565 tokens (recount 1565, as joined in the prompt 1565)
+  condition        n same ref  over  tok/B joined/B  recount  prefix  depth retr.rec  recomp  content
+  rule           110     True     0  0.962    0.965        0     110   16.7    0.772   0.772  responses kept in 0/1836, requestBody 640 (raw: 402/1100)
+  raw k=20       110     True     0  2.015    2.015        0     110   20.0    0.833   0.833  raw chunks identical to retrieval: 110/110 start with the reference
+  AttentionRAG   110     True     0  0.982    0.983        0     110   25.1    0.870   0.870  
+  fixed hint     110     True     0  0.964    0.965        0     110   33.6    0.946   0.946  
+  identity       110     True     0  0.978    0.979        0     110   40.7    0.975   0.975  parameters/requestBody/responses found 0x in 4479 chunks
+  no context     110     True     0  0.000    0.000        0     110    0.0    0.000   0.000  non-empty contexts: 0
+
+====================================================================================================
+C. Generated code against contexts and logs
+====================================================================================================
+instance 1 rule           rescored  110 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 1 raw k=20       rescored  110 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 1 AttentionRAG   rescored  110 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 1 fixed hint     rescored  110 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 1 identity       rescored  110 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 1 no context     rescored  110 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 2 rule           rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 2 raw k=20       rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 2 AttentionRAG   rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+[scoring] generated code does not parse: invalid syntax (<unknown>, line 52)
+instance 2 fixed hint     rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 2 identity       rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 2 no context     rescored  110 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 3 rule           rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 3 raw k=20       rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 3 AttentionRAG   rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 3 fixed hint     rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 3 identity       rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 3 no context     rescored  110 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 4 rule           rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 4 raw k=20       rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 4 AttentionRAG   rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 4 fixed hint     rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 4 identity       rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 4 no context     rescored  110 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 5 rule           rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 5 raw k=20       rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 5 AttentionRAG   rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 5 fixed hint     rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 5 identity       rescored  330 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+instance 5 no context     rescored  110 queries, differ from log (beyond rounding): 0, from the stored recall: 0
+
+uncompressed arm: 550 (instance, query) pairs, 0 conflicting codes across conditions/runs
+
+condition      halluc/run  API input tokens/query  reference arm
+rule                  0.2                    1584           1638
+raw k=20              1.0                    3106           1638
+AttentionRAG          3.3                    1609           1638
+fixed hint            1.3                    1573           1638
+identity              0.5                    1596           1638
+no context          312.2                     160           1735
+(input tokens include the prompt template and the task; reference arm = the cached raw k=10 composition)
+
+recall from the logs (two decimals per query) vs. exact recall from the stored code
+(same queries and runs; instance 1 has only its last run stored)
+  rule           exact 0.7342  over 550 queries
+  raw k=10       exact 0.6097  over 550 queries
+  raw k=20       exact 0.7541  over 550 queries
+  AttentionRAG   exact 0.7608  over 550 queries
+  fixed hint     exact 0.8168  over 550 queries
+  identity       exact 0.8155  over 550 queries
+  no context     exact 0.1806  over 550 queries
+
+====================================================================================================
+D. Figure values: drawn vs. recomputed
+====================================================================================================
+
+depth (fig. eval-depth / eval-variance)
+  rule           drawn 16.6     computed 16.524   <-- CHECK
+  raw k=20       drawn 20.0     computed 20.000
+  AttentionRAG   drawn 25.3     computed 25.562   <-- CHECK
+  fixed hint     drawn 33.8     computed 33.942   <-- CHECK
+  identity       drawn 40.6     computed 40.924   <-- CHECK
+
+recall (fig. eval-depth / eval-tradeoff)
+  raw k=10       drawn 0.61     computed 0.610
+  rule           drawn 0.735    computed 0.735
+  raw k=20       drawn 0.75     computed 0.750
+  AttentionRAG   drawn 0.756    computed 0.756
+  fixed hint     drawn 0.808    computed 0.808
+  identity       drawn 0.818    computed 0.818
+  no context     drawn 0.18     computed 0.180
+
+instance 1 depth (fig. design-budget, rounded)
+  rule           drawn 16       computed 16
+  AttentionRAG   drawn 26       computed 26
+  identity       drawn 42       computed 42
+
+instance 1 retrieval recall (fig. design-budget)
+  raw k=10       drawn 0.632    computed 0.632
+  rule           drawn 0.751    computed 0.751
+  AttentionRAG   drawn 0.878    computed 0.878
+  identity       drawn 0.976    computed 0.976
+
+====================================================================================================
+Summary
+====================================================================================================
+depth (fig. eval-depth / eval-variance): rule drawn 16.6, computed 16.524
+depth (fig. eval-depth / eval-variance): AttentionRAG drawn 25.3, computed 25.562
+depth (fig. eval-depth / eval-variance): fixed hint drawn 33.8, computed 33.942
+depth (fig. eval-depth / eval-variance): identity drawn 40.6, computed 40.924

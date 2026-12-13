@@ -1,0 +1,1101 @@
+condition,label,query,queryset,raw_tokens,compressed_tokens,chunks_in,chunks_out
+AttentionRAG,k10,1,energy,1365,736,10,10
+AttentionRAG,k10,2,energy,1699,609,10,10
+AttentionRAG,k10,3,energy,1825,409,10,10
+AttentionRAG,k10,4,energy,1839,814,10,10
+AttentionRAG,k10,5,energy,1563,489,10,10
+AttentionRAG,k10,6,energy,2020,575,10,10
+AttentionRAG,k10,7,energy,1364,674,10,10
+AttentionRAG,k10,8,energy,1869,547,10,10
+AttentionRAG,k10,9,energy,1488,817,10,10
+AttentionRAG,k10,10,energy,1303,604,10,10
+AttentionRAG,k10,11,materials,1513,601,10,10
+AttentionRAG,k10,12,materials,1307,586,10,10
+AttentionRAG,k10,13,materials,1544,547,10,10
+AttentionRAG,k10,14,materials,1737,474,10,10
+AttentionRAG,k10,15,materials,1756,516,10,10
+AttentionRAG,k10,16,materials,1609,576,10,10
+AttentionRAG,k10,17,materials,1722,491,10,10
+AttentionRAG,k10,18,materials,1274,607,10,10
+AttentionRAG,k10,19,materials,1677,630,10,10
+AttentionRAG,k10,20,materials,1653,723,10,10
+AttentionRAG,k10,21,industrials,1698,620,10,10
+AttentionRAG,k10,22,industrials,1679,810,10,10
+AttentionRAG,k10,23,industrials,1452,600,10,10
+AttentionRAG,k10,24,industrials,1652,633,10,10
+AttentionRAG,k10,25,industrials,1675,585,10,10
+AttentionRAG,k10,26,industrials,1725,738,10,10
+AttentionRAG,k10,27,industrials,2089,665,10,10
+AttentionRAG,k10,28,industrials,1639,480,10,10
+AttentionRAG,k10,29,industrials,1626,672,10,10
+AttentionRAG,k10,30,industrials,1679,752,10,10
+AttentionRAG,k10,31,consumer discretionary,1825,754,10,10
+AttentionRAG,k10,32,consumer discretionary,1936,647,10,10
+AttentionRAG,k10,33,consumer discretionary,1337,765,10,10
+AttentionRAG,k10,34,consumer discretionary,1247,715,10,10
+AttentionRAG,k10,35,consumer discretionary,1359,650,10,10
+AttentionRAG,k10,36,consumer discretionary,1114,579,10,10
+AttentionRAG,k10,37,consumer discretionary,1389,621,10,10
+AttentionRAG,k10,38,consumer discretionary,1284,568,10,10
+AttentionRAG,k10,39,consumer discretionary,1830,577,10,10
+AttentionRAG,k10,40,consumer discretionary,1393,545,10,10
+AttentionRAG,k10,41,consumer staples,1383,425,10,10
+AttentionRAG,k10,42,consumer staples,1409,477,10,10
+AttentionRAG,k10,43,consumer staples,1432,473,10,10
+AttentionRAG,k10,44,consumer staples,1962,729,10,10
+AttentionRAG,k10,45,consumer staples,1453,625,10,10
+AttentionRAG,k10,46,consumer staples,1657,553,10,10
+AttentionRAG,k10,47,consumer staples,1672,484,10,10
+AttentionRAG,k10,48,consumer staples,1317,667,10,10
+AttentionRAG,k10,49,consumer staples,1750,812,10,10
+AttentionRAG,k10,50,consumer staples,1419,534,10,10
+AttentionRAG,k10,51,health care,1321,536,10,10
+AttentionRAG,k10,52,health care,1795,670,10,10
+AttentionRAG,k10,53,health care,1756,787,10,10
+AttentionRAG,k10,54,health care,1867,480,10,10
+AttentionRAG,k10,55,health care,1535,609,10,10
+AttentionRAG,k10,56,health care,1967,481,10,10
+AttentionRAG,k10,57,health care,1367,539,10,10
+AttentionRAG,k10,58,health care,1660,581,10,10
+AttentionRAG,k10,59,health care,1458,430,10,10
+AttentionRAG,k10,60,health care,1673,621,10,10
+AttentionRAG,k10,61,financials,1334,757,10,10
+AttentionRAG,k10,62,financials,1595,580,10,10
+AttentionRAG,k10,63,financials,1574,561,10,10
+AttentionRAG,k10,64,financials,1395,470,10,10
+AttentionRAG,k10,65,financials,1741,650,10,10
+AttentionRAG,k10,66,financials,1534,527,10,10
+AttentionRAG,k10,67,financials,1560,562,10,10
+AttentionRAG,k10,68,financials,1260,579,10,10
+AttentionRAG,k10,69,financials,1415,752,10,10
+AttentionRAG,k10,70,financials,1415,590,10,10
+AttentionRAG,k10,71,information technology,1356,642,10,10
+AttentionRAG,k10,72,information technology,1480,549,10,10
+AttentionRAG,k10,73,information technology,1161,587,10,10
+AttentionRAG,k10,74,information technology,1423,593,10,10
+AttentionRAG,k10,75,information technology,1264,456,10,10
+AttentionRAG,k10,76,information technology,1137,551,10,10
+AttentionRAG,k10,77,information technology,1177,454,10,10
+AttentionRAG,k10,78,information technology,1047,550,10,10
+AttentionRAG,k10,79,information technology,1075,460,10,10
+AttentionRAG,k10,80,information technology,1496,622,10,10
+AttentionRAG,k10,81,communication services,2027,866,10,10
+AttentionRAG,k10,82,communication services,1958,502,10,10
+AttentionRAG,k10,83,communication services,1747,527,10,10
+AttentionRAG,k10,84,communication services,1668,748,10,10
+AttentionRAG,k10,85,communication services,1383,671,10,10
+AttentionRAG,k10,86,communication services,1514,649,10,10
+AttentionRAG,k10,87,communication services,2068,717,10,10
+AttentionRAG,k10,88,communication services,1134,612,10,10
+AttentionRAG,k10,89,communication services,1245,645,10,10
+AttentionRAG,k10,90,communication services,1474,733,10,10
+AttentionRAG,k10,91,utilities,1836,632,10,10
+AttentionRAG,k10,92,utilities,1714,492,10,10
+AttentionRAG,k10,93,utilities,1822,633,10,10
+AttentionRAG,k10,94,utilities,1788,678,10,10
+AttentionRAG,k10,95,utilities,1810,756,10,10
+AttentionRAG,k10,96,utilities,1712,493,10,10
+AttentionRAG,k10,97,utilities,1595,557,10,10
+AttentionRAG,k10,98,utilities,1669,492,10,10
+AttentionRAG,k10,99,utilities,1463,593,10,10
+AttentionRAG,k10,100,utilities,1392,827,10,10
+AttentionRAG,k10,101,real estate,2186,1072,10,10
+AttentionRAG,k10,102,real estate,2110,768,10,10
+AttentionRAG,k10,103,real estate,2496,756,10,10
+AttentionRAG,k10,104,real estate,2680,863,10,10
+AttentionRAG,k10,105,real estate,1823,562,10,10
+AttentionRAG,k10,106,real estate,2680,687,10,10
+AttentionRAG,k10,107,real estate,2019,666,10,10
+AttentionRAG,k10,108,real estate,2538,689,10,10
+AttentionRAG,k10,109,real estate,2063,637,10,10
+AttentionRAG,k10,110,real estate,2200,830,10,10
+AttentionRAG without identity,k10-noid,1,energy,1365,681,10,10
+AttentionRAG without identity,k10-noid,2,energy,1699,555,10,10
+AttentionRAG without identity,k10-noid,3,energy,1825,343,10,10
+AttentionRAG without identity,k10-noid,4,energy,1839,709,10,10
+AttentionRAG without identity,k10-noid,5,energy,1563,420,10,10
+AttentionRAG without identity,k10-noid,6,energy,2020,467,10,10
+AttentionRAG without identity,k10-noid,7,energy,1364,614,10,10
+AttentionRAG without identity,k10-noid,8,energy,1869,363,10,10
+AttentionRAG without identity,k10-noid,9,energy,1488,734,10,10
+AttentionRAG without identity,k10-noid,10,energy,1303,567,10,10
+AttentionRAG without identity,k10-noid,11,materials,1513,372,10,10
+AttentionRAG without identity,k10-noid,12,materials,1307,391,10,10
+AttentionRAG without identity,k10-noid,13,materials,1544,352,10,10
+AttentionRAG without identity,k10-noid,14,materials,1737,352,10,10
+AttentionRAG without identity,k10-noid,15,materials,1756,422,10,10
+AttentionRAG without identity,k10-noid,16,materials,1609,420,10,10
+AttentionRAG without identity,k10-noid,17,materials,1722,363,10,10
+AttentionRAG without identity,k10-noid,18,materials,1274,546,10,10
+AttentionRAG without identity,k10-noid,19,materials,1677,583,10,10
+AttentionRAG without identity,k10-noid,20,materials,1653,649,10,10
+AttentionRAG without identity,k10-noid,21,industrials,1698,620,10,10
+AttentionRAG without identity,k10-noid,22,industrials,1679,735,10,10
+AttentionRAG without identity,k10-noid,23,industrials,1452,538,10,10
+AttentionRAG without identity,k10-noid,24,industrials,1652,424,10,10
+AttentionRAG without identity,k10-noid,25,industrials,1675,434,10,10
+AttentionRAG without identity,k10-noid,26,industrials,1725,642,10,10
+AttentionRAG without identity,k10-noid,27,industrials,2089,487,10,10
+AttentionRAG without identity,k10-noid,28,industrials,1639,272,10,10
+AttentionRAG without identity,k10-noid,29,industrials,1626,495,10,10
+AttentionRAG without identity,k10-noid,30,industrials,1679,665,10,10
+AttentionRAG without identity,k10-noid,31,consumer discretionary,1825,712,10,10
+AttentionRAG without identity,k10-noid,32,consumer discretionary,1936,529,10,10
+AttentionRAG without identity,k10-noid,33,consumer discretionary,1337,755,10,10
+AttentionRAG without identity,k10-noid,34,consumer discretionary,1247,686,10,10
+AttentionRAG without identity,k10-noid,35,consumer discretionary,1359,549,10,10
+AttentionRAG without identity,k10-noid,36,consumer discretionary,1114,537,10,10
+AttentionRAG without identity,k10-noid,37,consumer discretionary,1389,534,10,10
+AttentionRAG without identity,k10-noid,38,consumer discretionary,1284,557,10,10
+AttentionRAG without identity,k10-noid,39,consumer discretionary,1830,464,10,10
+AttentionRAG without identity,k10-noid,40,consumer discretionary,1393,415,10,10
+AttentionRAG without identity,k10-noid,41,consumer staples,1383,349,10,10
+AttentionRAG without identity,k10-noid,42,consumer staples,1409,425,10,10
+AttentionRAG without identity,k10-noid,43,consumer staples,1432,296,10,10
+AttentionRAG without identity,k10-noid,44,consumer staples,1962,678,10,10
+AttentionRAG without identity,k10-noid,45,consumer staples,1453,438,10,10
+AttentionRAG without identity,k10-noid,46,consumer staples,1657,483,10,10
+AttentionRAG without identity,k10-noid,47,consumer staples,1672,396,10,10
+AttentionRAG without identity,k10-noid,48,consumer staples,1317,631,10,10
+AttentionRAG without identity,k10-noid,49,consumer staples,1750,785,10,10
+AttentionRAG without identity,k10-noid,50,consumer staples,1419,400,10,10
+AttentionRAG without identity,k10-noid,51,health care,1321,408,10,10
+AttentionRAG without identity,k10-noid,52,health care,1795,621,10,10
+AttentionRAG without identity,k10-noid,53,health care,1756,581,10,10
+AttentionRAG without identity,k10-noid,54,health care,1867,305,10,10
+AttentionRAG without identity,k10-noid,55,health care,1535,475,10,10
+AttentionRAG without identity,k10-noid,56,health care,1967,252,10,10
+AttentionRAG without identity,k10-noid,57,health care,1367,343,10,10
+AttentionRAG without identity,k10-noid,58,health care,1660,544,10,10
+AttentionRAG without identity,k10-noid,59,health care,1458,381,10,10
+AttentionRAG without identity,k10-noid,60,health care,1673,590,10,10
+AttentionRAG without identity,k10-noid,61,financials,1334,571,10,10
+AttentionRAG without identity,k10-noid,62,financials,1595,494,10,10
+AttentionRAG without identity,k10-noid,63,financials,1574,553,10,10
+AttentionRAG without identity,k10-noid,64,financials,1395,386,10,10
+AttentionRAG without identity,k10-noid,65,financials,1741,489,10,10
+AttentionRAG without identity,k10-noid,66,financials,1534,359,10,10
+AttentionRAG without identity,k10-noid,67,financials,1560,402,10,10
+AttentionRAG without identity,k10-noid,68,financials,1260,471,10,10
+AttentionRAG without identity,k10-noid,69,financials,1415,641,10,10
+AttentionRAG without identity,k10-noid,70,financials,1415,499,10,10
+AttentionRAG without identity,k10-noid,71,information technology,1356,632,10,10
+AttentionRAG without identity,k10-noid,72,information technology,1480,489,10,10
+AttentionRAG without identity,k10-noid,73,information technology,1161,453,10,10
+AttentionRAG without identity,k10-noid,74,information technology,1423,430,10,10
+AttentionRAG without identity,k10-noid,75,information technology,1264,456,10,10
+AttentionRAG without identity,k10-noid,76,information technology,1137,533,10,10
+AttentionRAG without identity,k10-noid,77,information technology,1177,454,10,10
+AttentionRAG without identity,k10-noid,78,information technology,1047,376,10,10
+AttentionRAG without identity,k10-noid,79,information technology,1075,451,10,10
+AttentionRAG without identity,k10-noid,80,information technology,1496,622,10,10
+AttentionRAG without identity,k10-noid,81,communication services,2027,762,10,10
+AttentionRAG without identity,k10-noid,82,communication services,1958,346,10,10
+AttentionRAG without identity,k10-noid,83,communication services,1747,323,10,10
+AttentionRAG without identity,k10-noid,84,communication services,1668,692,10,10
+AttentionRAG without identity,k10-noid,85,communication services,1383,543,10,10
+AttentionRAG without identity,k10-noid,86,communication services,1514,550,10,10
+AttentionRAG without identity,k10-noid,87,communication services,2068,628,10,10
+AttentionRAG without identity,k10-noid,88,communication services,1134,573,10,10
+AttentionRAG without identity,k10-noid,89,communication services,1245,568,10,10
+AttentionRAG without identity,k10-noid,90,communication services,1474,610,10,10
+AttentionRAG without identity,k10-noid,91,utilities,1836,601,10,10
+AttentionRAG without identity,k10-noid,92,utilities,1714,301,10,10
+AttentionRAG without identity,k10-noid,93,utilities,1822,419,10,10
+AttentionRAG without identity,k10-noid,94,utilities,1788,638,10,10
+AttentionRAG without identity,k10-noid,95,utilities,1810,710,10,10
+AttentionRAG without identity,k10-noid,96,utilities,1712,402,10,10
+AttentionRAG without identity,k10-noid,97,utilities,1595,411,10,10
+AttentionRAG without identity,k10-noid,98,utilities,1669,386,10,10
+AttentionRAG without identity,k10-noid,99,utilities,1463,495,10,10
+AttentionRAG without identity,k10-noid,100,utilities,1392,789,10,10
+AttentionRAG without identity,k10-noid,101,real estate,2186,856,10,10
+AttentionRAG without identity,k10-noid,102,real estate,2110,574,10,10
+AttentionRAG without identity,k10-noid,103,real estate,2496,603,10,10
+AttentionRAG without identity,k10-noid,104,real estate,2680,787,10,10
+AttentionRAG without identity,k10-noid,105,real estate,1823,482,10,10
+AttentionRAG without identity,k10-noid,106,real estate,2680,558,10,10
+AttentionRAG without identity,k10-noid,107,real estate,2019,639,10,10
+AttentionRAG without identity,k10-noid,108,real estate,2538,589,10,10
+AttentionRAG without identity,k10-noid,109,real estate,2063,445,10,10
+AttentionRAG without identity,k10-noid,110,real estate,2200,808,10,10
+random + identity,random,1,energy,1365,608,10,10
+random + identity,random,2,energy,1699,629,10,10
+random + identity,random,3,energy,1825,632,10,10
+random + identity,random,4,energy,1839,657,10,10
+random + identity,random,5,energy,1563,546,10,10
+random + identity,random,6,energy,2020,718,10,10
+random + identity,random,7,energy,1364,641,10,10
+random + identity,random,8,energy,1869,608,10,10
+random + identity,random,9,energy,1488,626,10,10
+random + identity,random,10,energy,1303,629,10,10
+random + identity,random,11,materials,1513,560,10,10
+random + identity,random,12,materials,1307,583,10,10
+random + identity,random,13,materials,1544,569,10,10
+random + identity,random,14,materials,1737,616,10,10
+random + identity,random,15,materials,1756,562,10,10
+random + identity,random,16,materials,1609,552,10,10
+random + identity,random,17,materials,1722,563,10,10
+random + identity,random,18,materials,1274,653,10,10
+random + identity,random,19,materials,1677,535,10,10
+random + identity,random,20,materials,1653,615,10,10
+random + identity,random,21,industrials,1698,797,10,10
+random + identity,random,22,industrials,1679,683,10,10
+random + identity,random,23,industrials,1452,708,10,10
+random + identity,random,24,industrials,1652,649,10,10
+random + identity,random,25,industrials,1675,737,10,10
+random + identity,random,26,industrials,1725,725,10,10
+random + identity,random,27,industrials,2089,658,10,10
+random + identity,random,28,industrials,1639,682,10,10
+random + identity,random,29,industrials,1626,753,10,10
+random + identity,random,30,industrials,1679,684,10,10
+random + identity,random,31,consumer discretionary,1825,695,10,10
+random + identity,random,32,consumer discretionary,1936,631,10,10
+random + identity,random,33,consumer discretionary,1337,639,10,10
+random + identity,random,34,consumer discretionary,1247,641,10,10
+random + identity,random,35,consumer discretionary,1359,663,10,10
+random + identity,random,36,consumer discretionary,1114,597,10,10
+random + identity,random,37,consumer discretionary,1389,647,10,10
+random + identity,random,38,consumer discretionary,1284,683,10,10
+random + identity,random,39,consumer discretionary,1830,661,10,10
+random + identity,random,40,consumer discretionary,1393,627,10,10
+random + identity,random,41,consumer staples,1383,568,10,10
+random + identity,random,42,consumer staples,1409,517,10,10
+random + identity,random,43,consumer staples,1432,555,10,10
+random + identity,random,44,consumer staples,1962,566,10,10
+random + identity,random,45,consumer staples,1453,602,10,10
+random + identity,random,46,consumer staples,1657,523,10,10
+random + identity,random,47,consumer staples,1672,582,10,10
+random + identity,random,48,consumer staples,1317,577,10,10
+random + identity,random,49,consumer staples,1750,671,10,10
+random + identity,random,50,consumer staples,1419,620,10,10
+random + identity,random,51,health care,1321,620,10,10
+random + identity,random,52,health care,1795,772,10,10
+random + identity,random,53,health care,1756,632,10,10
+random + identity,random,54,health care,1867,719,10,10
+random + identity,random,55,health care,1535,669,10,10
+random + identity,random,56,health care,1967,616,10,10
+random + identity,random,57,health care,1367,674,10,10
+random + identity,random,58,health care,1660,809,10,10
+random + identity,random,59,health care,1458,696,10,10
+random + identity,random,60,health care,1673,684,10,10
+random + identity,random,61,financials,1334,680,10,10
+random + identity,random,62,financials,1595,668,10,10
+random + identity,random,63,financials,1574,766,10,10
+random + identity,random,64,financials,1395,631,10,10
+random + identity,random,65,financials,1741,724,10,10
+random + identity,random,66,financials,1534,662,10,10
+random + identity,random,67,financials,1560,682,10,10
+random + identity,random,68,financials,1260,619,10,10
+random + identity,random,69,financials,1415,593,10,10
+random + identity,random,70,financials,1415,615,10,10
+random + identity,random,71,information technology,1356,577,10,10
+random + identity,random,72,information technology,1480,541,10,10
+random + identity,random,73,information technology,1161,556,10,10
+random + identity,random,74,information technology,1423,583,10,10
+random + identity,random,75,information technology,1264,551,10,10
+random + identity,random,76,information technology,1137,566,10,10
+random + identity,random,77,information technology,1177,573,10,10
+random + identity,random,78,information technology,1047,590,10,10
+random + identity,random,79,information technology,1075,606,10,10
+random + identity,random,80,information technology,1496,624,10,10
+random + identity,random,81,communication services,2027,622,10,10
+random + identity,random,82,communication services,1958,625,10,10
+random + identity,random,83,communication services,1747,670,10,10
+random + identity,random,84,communication services,1668,580,10,10
+random + identity,random,85,communication services,1383,661,10,10
+random + identity,random,86,communication services,1514,619,10,10
+random + identity,random,87,communication services,2068,657,10,10
+random + identity,random,88,communication services,1134,662,10,10
+random + identity,random,89,communication services,1245,690,10,10
+random + identity,random,90,communication services,1474,628,10,10
+random + identity,random,91,utilities,1836,688,10,10
+random + identity,random,92,utilities,1714,675,10,10
+random + identity,random,93,utilities,1822,634,10,10
+random + identity,random,94,utilities,1788,679,10,10
+random + identity,random,95,utilities,1810,624,10,10
+random + identity,random,96,utilities,1712,614,10,10
+random + identity,random,97,utilities,1595,687,10,10
+random + identity,random,98,utilities,1669,768,10,10
+random + identity,random,99,utilities,1463,776,10,10
+random + identity,random,100,utilities,1392,682,10,10
+random + identity,random,101,real estate,2186,701,10,10
+random + identity,random,102,real estate,2110,713,10,10
+random + identity,random,103,real estate,2496,641,10,10
+random + identity,random,104,real estate,2680,649,10,10
+random + identity,random,105,real estate,1823,676,10,10
+random + identity,random,106,real estate,2680,649,10,10
+random + identity,random,107,real estate,2019,600,10,10
+random + identity,random,108,real estate,2538,667,10,10
+random + identity,random,109,real estate,2063,646,10,10
+random + identity,random,110,real estate,2200,697,10,10
+random without identity,random-k5-noid,1,energy,1365,557,10,10
+random without identity,random-k5-noid,2,energy,1699,521,10,10
+random without identity,random-k5-noid,3,energy,1825,549,10,10
+random without identity,random-k5-noid,4,energy,1839,569,10,10
+random without identity,random-k5-noid,5,energy,1563,490,10,10
+random without identity,random-k5-noid,6,energy,2020,553,10,10
+random without identity,random-k5-noid,7,energy,1364,574,10,10
+random without identity,random-k5-noid,8,energy,1869,452,10,10
+random without identity,random-k5-noid,9,energy,1488,503,10,10
+random without identity,random-k5-noid,10,energy,1303,558,10,10
+random without identity,random-k5-noid,11,materials,1513,458,10,10
+random without identity,random-k5-noid,12,materials,1307,494,10,10
+random without identity,random-k5-noid,13,materials,1544,440,10,10
+random without identity,random-k5-noid,14,materials,1737,590,10,10
+random without identity,random-k5-noid,15,materials,1756,502,10,10
+random without identity,random-k5-noid,16,materials,1609,442,10,10
+random without identity,random-k5-noid,17,materials,1722,576,10,10
+random without identity,random-k5-noid,18,materials,1274,594,10,10
+random without identity,random-k5-noid,19,materials,1677,389,10,10
+random without identity,random-k5-noid,20,materials,1653,616,10,10
+random without identity,random-k5-noid,21,industrials,1698,609,10,10
+random without identity,random-k5-noid,22,industrials,1679,581,10,10
+random without identity,random-k5-noid,23,industrials,1452,576,10,10
+random without identity,random-k5-noid,24,industrials,1652,544,10,10
+random without identity,random-k5-noid,25,industrials,1675,502,10,10
+random without identity,random-k5-noid,26,industrials,1725,549,10,10
+random without identity,random-k5-noid,27,industrials,2089,594,10,10
+random without identity,random-k5-noid,28,industrials,1639,522,10,10
+random without identity,random-k5-noid,29,industrials,1626,546,10,10
+random without identity,random-k5-noid,30,industrials,1679,585,10,10
+random without identity,random-k5-noid,31,consumer discretionary,1825,512,10,10
+random without identity,random-k5-noid,32,consumer discretionary,1936,421,10,10
+random without identity,random-k5-noid,33,consumer discretionary,1337,518,10,10
+random without identity,random-k5-noid,34,consumer discretionary,1247,526,10,10
+random without identity,random-k5-noid,35,consumer discretionary,1359,533,10,10
+random without identity,random-k5-noid,36,consumer discretionary,1114,511,10,10
+random without identity,random-k5-noid,37,consumer discretionary,1389,561,10,10
+random without identity,random-k5-noid,38,consumer discretionary,1284,520,10,10
+random without identity,random-k5-noid,39,consumer discretionary,1830,496,10,10
+random without identity,random-k5-noid,40,consumer discretionary,1393,541,10,10
+random without identity,random-k5-noid,41,consumer staples,1383,471,10,10
+random without identity,random-k5-noid,42,consumer staples,1409,467,10,10
+random without identity,random-k5-noid,43,consumer staples,1432,475,10,10
+random without identity,random-k5-noid,44,consumer staples,1962,462,10,10
+random without identity,random-k5-noid,45,consumer staples,1453,508,10,10
+random without identity,random-k5-noid,46,consumer staples,1657,481,10,10
+random without identity,random-k5-noid,47,consumer staples,1672,483,10,10
+random without identity,random-k5-noid,48,consumer staples,1317,447,10,10
+random without identity,random-k5-noid,49,consumer staples,1750,506,10,10
+random without identity,random-k5-noid,50,consumer staples,1419,483,10,10
+random without identity,random-k5-noid,51,health care,1321,533,10,10
+random without identity,random-k5-noid,52,health care,1795,649,10,10
+random without identity,random-k5-noid,53,health care,1756,499,10,10
+random without identity,random-k5-noid,54,health care,1867,622,10,10
+random without identity,random-k5-noid,55,health care,1535,532,10,10
+random without identity,random-k5-noid,56,health care,1967,517,10,10
+random without identity,random-k5-noid,57,health care,1367,507,10,10
+random without identity,random-k5-noid,58,health care,1660,646,10,10
+random without identity,random-k5-noid,59,health care,1458,603,10,10
+random without identity,random-k5-noid,60,health care,1673,594,10,10
+random without identity,random-k5-noid,61,financials,1334,517,10,10
+random without identity,random-k5-noid,62,financials,1595,626,10,10
+random without identity,random-k5-noid,63,financials,1574,579,10,10
+random without identity,random-k5-noid,64,financials,1395,490,10,10
+random without identity,random-k5-noid,65,financials,1741,599,10,10
+random without identity,random-k5-noid,66,financials,1534,588,10,10
+random without identity,random-k5-noid,67,financials,1560,541,10,10
+random without identity,random-k5-noid,68,financials,1260,505,10,10
+random without identity,random-k5-noid,69,financials,1415,503,10,10
+random without identity,random-k5-noid,70,financials,1415,520,10,10
+random without identity,random-k5-noid,71,information technology,1356,514,10,10
+random without identity,random-k5-noid,72,information technology,1480,446,10,10
+random without identity,random-k5-noid,73,information technology,1161,507,10,10
+random without identity,random-k5-noid,74,information technology,1423,450,10,10
+random without identity,random-k5-noid,75,information technology,1264,433,10,10
+random without identity,random-k5-noid,76,information technology,1137,421,10,10
+random without identity,random-k5-noid,77,information technology,1177,416,10,10
+random without identity,random-k5-noid,78,information technology,1047,453,10,10
+random without identity,random-k5-noid,79,information technology,1075,540,10,10
+random without identity,random-k5-noid,80,information technology,1496,528,10,10
+random without identity,random-k5-noid,81,communication services,2027,577,10,10
+random without identity,random-k5-noid,82,communication services,1958,580,10,10
+random without identity,random-k5-noid,83,communication services,1747,542,10,10
+random without identity,random-k5-noid,84,communication services,1668,447,10,10
+random without identity,random-k5-noid,85,communication services,1383,532,10,10
+random without identity,random-k5-noid,86,communication services,1514,505,10,10
+random without identity,random-k5-noid,87,communication services,2068,613,10,10
+random without identity,random-k5-noid,88,communication services,1134,535,10,10
+random without identity,random-k5-noid,89,communication services,1245,574,10,10
+random without identity,random-k5-noid,90,communication services,1474,513,10,10
+random without identity,random-k5-noid,91,utilities,1836,529,10,10
+random without identity,random-k5-noid,92,utilities,1714,539,10,10
+random without identity,random-k5-noid,93,utilities,1822,509,10,10
+random without identity,random-k5-noid,94,utilities,1788,490,10,10
+random without identity,random-k5-noid,95,utilities,1810,497,10,10
+random without identity,random-k5-noid,96,utilities,1712,469,10,10
+random without identity,random-k5-noid,97,utilities,1595,565,10,10
+random without identity,random-k5-noid,98,utilities,1669,626,10,10
+random without identity,random-k5-noid,99,utilities,1463,636,10,10
+random without identity,random-k5-noid,100,utilities,1392,547,10,10
+random without identity,random-k5-noid,101,real estate,2186,586,10,10
+random without identity,random-k5-noid,102,real estate,2110,571,10,10
+random without identity,random-k5-noid,103,real estate,2496,566,10,10
+random without identity,random-k5-noid,104,real estate,2680,527,10,10
+random without identity,random-k5-noid,105,real estate,1823,574,10,10
+random without identity,random-k5-noid,106,real estate,2680,527,10,10
+random without identity,random-k5-noid,107,real estate,2019,489,10,10
+random without identity,random-k5-noid,108,real estate,2538,540,10,10
+random without identity,random-k5-noid,109,real estate,2063,574,10,10
+random without identity,random-k5-noid,110,real estate,2200,556,10,10
+identity,identity,1,energy,1365,388,10,10
+identity,identity,2,energy,1699,378,10,10
+identity,identity,3,energy,1825,371,10,10
+identity,identity,4,energy,1839,361,10,10
+identity,identity,5,energy,1563,389,10,10
+identity,identity,6,energy,2020,379,10,10
+identity,identity,7,energy,1364,392,10,10
+identity,identity,8,energy,1869,368,10,10
+identity,identity,9,energy,1488,403,10,10
+identity,identity,10,energy,1303,391,10,10
+identity,identity,11,materials,1513,356,10,10
+identity,identity,12,materials,1307,387,10,10
+identity,identity,13,materials,1544,350,10,10
+identity,identity,14,materials,1737,403,10,10
+identity,identity,15,materials,1756,395,10,10
+identity,identity,16,materials,1609,350,10,10
+identity,identity,17,materials,1722,394,10,10
+identity,identity,18,materials,1274,392,10,10
+identity,identity,19,materials,1677,363,10,10
+identity,identity,20,materials,1653,398,10,10
+identity,identity,21,industrials,1698,425,10,10
+identity,identity,22,industrials,1679,436,10,10
+identity,identity,23,industrials,1452,430,10,10
+identity,identity,24,industrials,1652,389,10,10
+identity,identity,25,industrials,1675,424,10,10
+identity,identity,26,industrials,1725,414,10,10
+identity,identity,27,industrials,2089,417,10,10
+identity,identity,28,industrials,1639,348,10,10
+identity,identity,29,industrials,1626,420,10,10
+identity,identity,30,industrials,1679,427,10,10
+identity,identity,31,consumer discretionary,1825,421,10,10
+identity,identity,32,consumer discretionary,1936,435,10,10
+identity,identity,33,consumer discretionary,1337,390,10,10
+identity,identity,34,consumer discretionary,1247,405,10,10
+identity,identity,35,consumer discretionary,1359,408,10,10
+identity,identity,36,consumer discretionary,1114,357,10,10
+identity,identity,37,consumer discretionary,1389,420,10,10
+identity,identity,38,consumer discretionary,1284,414,10,10
+identity,identity,39,consumer discretionary,1830,443,10,10
+identity,identity,40,consumer discretionary,1393,423,10,10
+identity,identity,41,consumer staples,1383,340,10,10
+identity,identity,42,consumer staples,1409,358,10,10
+identity,identity,43,consumer staples,1432,377,10,10
+identity,identity,44,consumer staples,1962,375,10,10
+identity,identity,45,consumer staples,1453,370,10,10
+identity,identity,46,consumer staples,1657,357,10,10
+identity,identity,47,consumer staples,1672,358,10,10
+identity,identity,48,consumer staples,1317,343,10,10
+identity,identity,49,consumer staples,1750,374,10,10
+identity,identity,50,consumer staples,1419,357,10,10
+identity,identity,51,health care,1321,384,10,10
+identity,identity,52,health care,1795,378,10,10
+identity,identity,53,health care,1756,347,10,10
+identity,identity,54,health care,1867,375,10,10
+identity,identity,55,health care,1535,387,10,10
+identity,identity,56,health care,1967,369,10,10
+identity,identity,57,health care,1367,386,10,10
+identity,identity,58,health care,1660,376,10,10
+identity,identity,59,health care,1458,390,10,10
+identity,identity,60,health care,1673,380,10,10
+identity,identity,61,financials,1334,356,10,10
+identity,identity,62,financials,1595,356,10,10
+identity,identity,63,financials,1574,336,10,10
+identity,identity,64,financials,1395,350,10,10
+identity,identity,65,financials,1741,334,10,10
+identity,identity,66,financials,1534,338,10,10
+identity,identity,67,financials,1560,340,10,10
+identity,identity,68,financials,1260,348,10,10
+identity,identity,69,financials,1415,364,10,10
+identity,identity,70,financials,1415,352,10,10
+identity,identity,71,information technology,1356,357,10,10
+identity,identity,72,information technology,1480,358,10,10
+identity,identity,73,information technology,1161,347,10,10
+identity,identity,74,information technology,1423,366,10,10
+identity,identity,75,information technology,1264,335,10,10
+identity,identity,76,information technology,1137,353,10,10
+identity,identity,77,information technology,1177,343,10,10
+identity,identity,78,information technology,1047,330,10,10
+identity,identity,79,information technology,1075,339,10,10
+identity,identity,80,information technology,1496,334,10,10
+identity,identity,81,communication services,2027,379,10,10
+identity,identity,82,communication services,1958,375,10,10
+identity,identity,83,communication services,1747,350,10,10
+identity,identity,84,communication services,1668,365,10,10
+identity,identity,85,communication services,1383,353,10,10
+identity,identity,86,communication services,1514,357,10,10
+identity,identity,87,communication services,2068,370,10,10
+identity,identity,88,communication services,1134,369,10,10
+identity,identity,89,communication services,1245,364,10,10
+identity,identity,90,communication services,1474,352,10,10
+identity,identity,91,utilities,1836,386,10,10
+identity,identity,92,utilities,1714,395,10,10
+identity,identity,93,utilities,1822,384,10,10
+identity,identity,94,utilities,1788,383,10,10
+identity,identity,95,utilities,1810,373,10,10
+identity,identity,96,utilities,1712,395,10,10
+identity,identity,97,utilities,1595,403,10,10
+identity,identity,98,utilities,1669,414,10,10
+identity,identity,99,utilities,1463,418,10,10
+identity,identity,100,utilities,1392,403,10,10
+identity,identity,101,real estate,2186,429,10,10
+identity,identity,102,real estate,2110,447,10,10
+identity,identity,103,real estate,2496,393,10,10
+identity,identity,104,real estate,2680,426,10,10
+identity,identity,105,real estate,1823,412,10,10
+identity,identity,106,real estate,2680,426,10,10
+identity,identity,107,real estate,2019,377,10,10
+identity,identity,108,real estate,2538,456,10,10
+identity,identity,109,real estate,2063,424,10,10
+identity,identity,110,real estate,2200,467,10,10
+path and verb,pathverb,1,energy,1365,68,10,10
+path and verb,pathverb,2,energy,1699,73,10,10
+path and verb,pathverb,3,energy,1825,72,10,10
+path and verb,pathverb,4,energy,1839,73,10,10
+path and verb,pathverb,5,energy,1563,71,10,10
+path and verb,pathverb,6,energy,2020,75,10,10
+path and verb,pathverb,7,energy,1364,71,10,10
+path and verb,pathverb,8,energy,1869,70,10,10
+path and verb,pathverb,9,energy,1488,73,10,10
+path and verb,pathverb,10,energy,1303,70,10,10
+path and verb,pathverb,11,materials,1513,81,10,10
+path and verb,pathverb,12,materials,1307,73,10,10
+path and verb,pathverb,13,materials,1544,80,10,10
+path and verb,pathverb,14,materials,1737,66,10,10
+path and verb,pathverb,15,materials,1756,74,10,10
+path and verb,pathverb,16,materials,1609,78,10,10
+path and verb,pathverb,17,materials,1722,78,10,10
+path and verb,pathverb,18,materials,1274,68,10,10
+path and verb,pathverb,19,materials,1677,78,10,10
+path and verb,pathverb,20,materials,1653,77,10,10
+path and verb,pathverb,21,industrials,1698,77,10,10
+path and verb,pathverb,22,industrials,1679,93,10,10
+path and verb,pathverb,23,industrials,1452,68,10,10
+path and verb,pathverb,24,industrials,1652,70,10,10
+path and verb,pathverb,25,industrials,1675,77,10,10
+path and verb,pathverb,26,industrials,1725,82,10,10
+path and verb,pathverb,27,industrials,2089,80,10,10
+path and verb,pathverb,28,industrials,1639,66,10,10
+path and verb,pathverb,29,industrials,1626,81,10,10
+path and verb,pathverb,30,industrials,1679,89,10,10
+path and verb,pathverb,31,consumer discretionary,1825,77,10,10
+path and verb,pathverb,32,consumer discretionary,1936,84,10,10
+path and verb,pathverb,33,consumer discretionary,1337,70,10,10
+path and verb,pathverb,34,consumer discretionary,1247,83,10,10
+path and verb,pathverb,35,consumer discretionary,1359,76,10,10
+path and verb,pathverb,36,consumer discretionary,1114,78,10,10
+path and verb,pathverb,37,consumer discretionary,1389,71,10,10
+path and verb,pathverb,38,consumer discretionary,1284,85,10,10
+path and verb,pathverb,39,consumer discretionary,1830,82,10,10
+path and verb,pathverb,40,consumer discretionary,1393,78,10,10
+path and verb,pathverb,41,consumer staples,1383,65,10,10
+path and verb,pathverb,42,consumer staples,1409,73,10,10
+path and verb,pathverb,43,consumer staples,1432,78,10,10
+path and verb,pathverb,44,consumer staples,1962,72,10,10
+path and verb,pathverb,45,consumer staples,1453,73,10,10
+path and verb,pathverb,46,consumer staples,1657,78,10,10
+path and verb,pathverb,47,consumer staples,1672,70,10,10
+path and verb,pathverb,48,consumer staples,1317,67,10,10
+path and verb,pathverb,49,consumer staples,1750,67,10,10
+path and verb,pathverb,50,consumer staples,1419,73,10,10
+path and verb,pathverb,51,health care,1321,78,10,10
+path and verb,pathverb,52,health care,1795,70,10,10
+path and verb,pathverb,53,health care,1756,78,10,10
+path and verb,pathverb,54,health care,1867,75,10,10
+path and verb,pathverb,55,health care,1535,81,10,10
+path and verb,pathverb,56,health care,1967,85,10,10
+path and verb,pathverb,57,health care,1367,78,10,10
+path and verb,pathverb,58,health care,1660,67,10,10
+path and verb,pathverb,59,health care,1458,75,10,10
+path and verb,pathverb,60,health care,1673,68,10,10
+path and verb,pathverb,61,financials,1334,78,10,10
+path and verb,pathverb,62,financials,1595,77,10,10
+path and verb,pathverb,63,financials,1574,67,10,10
+path and verb,pathverb,64,financials,1395,71,10,10
+path and verb,pathverb,65,financials,1741,67,10,10
+path and verb,pathverb,66,financials,1534,73,10,10
+path and verb,pathverb,67,financials,1560,69,10,10
+path and verb,pathverb,68,financials,1260,72,10,10
+path and verb,pathverb,69,financials,1415,82,10,10
+path and verb,pathverb,70,financials,1415,74,10,10
+path and verb,pathverb,71,information technology,1356,65,10,10
+path and verb,pathverb,72,information technology,1480,69,10,10
+path and verb,pathverb,73,information technology,1161,74,10,10
+path and verb,pathverb,74,information technology,1423,80,10,10
+path and verb,pathverb,75,information technology,1264,68,10,10
+path and verb,pathverb,76,information technology,1137,76,10,10
+path and verb,pathverb,77,information technology,1177,69,10,10
+path and verb,pathverb,78,information technology,1047,65,10,10
+path and verb,pathverb,79,information technology,1075,74,10,10
+path and verb,pathverb,80,information technology,1496,64,10,10
+path and verb,pathverb,81,communication services,2027,81,10,10
+path and verb,pathverb,82,communication services,1958,77,10,10
+path and verb,pathverb,83,communication services,1747,79,10,10
+path and verb,pathverb,84,communication services,1668,76,10,10
+path and verb,pathverb,85,communication services,1383,59,10,10
+path and verb,pathverb,86,communication services,1514,81,10,10
+path and verb,pathverb,87,communication services,2068,74,10,10
+path and verb,pathverb,88,communication services,1134,60,10,10
+path and verb,pathverb,89,communication services,1245,60,10,10
+path and verb,pathverb,90,communication services,1474,70,10,10
+path and verb,pathverb,91,utilities,1836,65,10,10
+path and verb,pathverb,92,utilities,1714,70,10,10
+path and verb,pathverb,93,utilities,1822,66,10,10
+path and verb,pathverb,94,utilities,1788,81,10,10
+path and verb,pathverb,95,utilities,1810,72,10,10
+path and verb,pathverb,96,utilities,1712,70,10,10
+path and verb,pathverb,97,utilities,1595,69,10,10
+path and verb,pathverb,98,utilities,1669,82,10,10
+path and verb,pathverb,99,utilities,1463,79,10,10
+path and verb,pathverb,100,utilities,1392,77,10,10
+path and verb,pathverb,101,real estate,2186,75,10,10
+path and verb,pathverb,102,real estate,2110,63,10,10
+path and verb,pathverb,103,real estate,2496,76,10,10
+path and verb,pathverb,104,real estate,2680,76,10,10
+path and verb,pathverb,105,real estate,1823,64,10,10
+path and verb,pathverb,106,real estate,2680,76,10,10
+path and verb,pathverb,107,real estate,2019,77,10,10
+path and verb,pathverb,108,real estate,2538,68,10,10
+path and verb,pathverb,109,real estate,2063,71,10,10
+path and verb,pathverb,110,real estate,2200,62,10,10
+rule,reqschema,1,energy,1365,498,10,10
+rule,reqschema,2,energy,1699,1022,10,10
+rule,reqschema,3,energy,1825,876,10,10
+rule,reqschema,4,energy,1839,833,10,10
+rule,reqschema,5,energy,1563,693,10,10
+rule,reqschema,6,energy,2020,1243,10,10
+rule,reqschema,7,energy,1364,657,10,10
+rule,reqschema,8,energy,1869,1245,10,10
+rule,reqschema,9,energy,1488,791,10,10
+rule,reqschema,10,energy,1303,595,10,10
+rule,reqschema,11,materials,1513,996,10,10
+rule,reqschema,12,materials,1307,686,10,10
+rule,reqschema,13,materials,1544,1058,10,10
+rule,reqschema,14,materials,1737,1149,10,10
+rule,reqschema,15,materials,1756,1049,10,10
+rule,reqschema,16,materials,1609,1138,10,10
+rule,reqschema,17,materials,1722,1143,10,10
+rule,reqschema,18,materials,1274,725,10,10
+rule,reqschema,19,materials,1677,1028,10,10
+rule,reqschema,20,materials,1653,1080,10,10
+rule,reqschema,21,industrials,1698,1119,10,10
+rule,reqschema,22,industrials,1679,1239,10,10
+rule,reqschema,23,industrials,1452,841,10,10
+rule,reqschema,24,industrials,1652,844,10,10
+rule,reqschema,25,industrials,1675,958,10,10
+rule,reqschema,26,industrials,1725,1173,10,10
+rule,reqschema,27,industrials,2089,1460,10,10
+rule,reqschema,28,industrials,1639,995,10,10
+rule,reqschema,29,industrials,1626,1046,10,10
+rule,reqschema,30,industrials,1679,1304,10,10
+rule,reqschema,31,consumer discretionary,1825,1017,10,10
+rule,reqschema,32,consumer discretionary,1936,1146,10,10
+rule,reqschema,33,consumer discretionary,1337,821,10,10
+rule,reqschema,34,consumer discretionary,1247,770,10,10
+rule,reqschema,35,consumer discretionary,1359,873,10,10
+rule,reqschema,36,consumer discretionary,1114,753,10,10
+rule,reqschema,37,consumer discretionary,1389,921,10,10
+rule,reqschema,38,consumer discretionary,1284,795,10,10
+rule,reqschema,39,consumer discretionary,1830,1176,10,10
+rule,reqschema,40,consumer discretionary,1393,869,10,10
+rule,reqschema,41,consumer staples,1383,752,10,10
+rule,reqschema,42,consumer staples,1409,878,10,10
+rule,reqschema,43,consumer staples,1432,665,10,10
+rule,reqschema,44,consumer staples,1962,958,10,10
+rule,reqschema,45,consumer staples,1453,780,10,10
+rule,reqschema,46,consumer staples,1657,1118,10,10
+rule,reqschema,47,consumer staples,1672,1202,10,10
+rule,reqschema,48,consumer staples,1317,755,10,10
+rule,reqschema,49,consumer staples,1750,1057,10,10
+rule,reqschema,50,consumer staples,1419,491,10,10
+rule,reqschema,51,health care,1321,733,10,10
+rule,reqschema,52,health care,1795,949,10,10
+rule,reqschema,53,health care,1756,1163,10,10
+rule,reqschema,54,health care,1867,810,10,10
+rule,reqschema,55,health care,1535,958,10,10
+rule,reqschema,56,health care,1967,1060,10,10
+rule,reqschema,57,health care,1367,744,10,10
+rule,reqschema,58,health care,1660,710,10,10
+rule,reqschema,59,health care,1458,626,10,10
+rule,reqschema,60,health care,1673,698,10,10
+rule,reqschema,61,financials,1334,855,10,10
+rule,reqschema,62,financials,1595,1056,10,10
+rule,reqschema,63,financials,1574,756,10,10
+rule,reqschema,64,financials,1395,938,10,10
+rule,reqschema,65,financials,1741,1070,10,10
+rule,reqschema,66,financials,1534,1081,10,10
+rule,reqschema,67,financials,1560,945,10,10
+rule,reqschema,68,financials,1260,845,10,10
+rule,reqschema,69,financials,1415,1056,10,10
+rule,reqschema,70,financials,1415,979,10,10
+rule,reqschema,71,information technology,1356,825,10,10
+rule,reqschema,72,information technology,1480,967,10,10
+rule,reqschema,73,information technology,1161,798,10,10
+rule,reqschema,74,information technology,1423,1120,10,10
+rule,reqschema,75,information technology,1264,832,10,10
+rule,reqschema,76,information technology,1137,712,10,10
+rule,reqschema,77,information technology,1177,704,10,10
+rule,reqschema,78,information technology,1047,561,10,10
+rule,reqschema,79,information technology,1075,777,10,10
+rule,reqschema,80,information technology,1496,993,10,10
+rule,reqschema,81,communication services,2027,1168,10,10
+rule,reqschema,82,communication services,1958,1119,10,10
+rule,reqschema,83,communication services,1747,944,10,10
+rule,reqschema,84,communication services,1668,958,10,10
+rule,reqschema,85,communication services,1383,630,10,10
+rule,reqschema,86,communication services,1514,804,10,10
+rule,reqschema,87,communication services,2068,1250,10,10
+rule,reqschema,88,communication services,1134,553,10,10
+rule,reqschema,89,communication services,1245,505,10,10
+rule,reqschema,90,communication services,1474,903,10,10
+rule,reqschema,91,utilities,1836,1152,10,10
+rule,reqschema,92,utilities,1714,1053,10,10
+rule,reqschema,93,utilities,1822,1266,10,10
+rule,reqschema,94,utilities,1788,953,10,10
+rule,reqschema,95,utilities,1810,1012,10,10
+rule,reqschema,96,utilities,1712,1004,10,10
+rule,reqschema,97,utilities,1595,864,10,10
+rule,reqschema,98,utilities,1669,795,10,10
+rule,reqschema,99,utilities,1463,527,10,10
+rule,reqschema,100,utilities,1392,771,10,10
+rule,reqschema,101,real estate,2186,1420,10,10
+rule,reqschema,102,real estate,2110,1456,10,10
+rule,reqschema,103,real estate,2496,1526,10,10
+rule,reqschema,104,real estate,2680,1636,10,10
+rule,reqschema,105,real estate,1823,1243,10,10
+rule,reqschema,106,real estate,2680,1636,10,10
+rule,reqschema,107,real estate,2019,1256,10,10
+rule,reqschema,108,real estate,2538,1736,10,10
+rule,reqschema,109,real estate,2063,1163,10,10
+rule,reqschema,110,real estate,2200,1566,10,10
+fixed hint,k10-fixhint,1,energy,1365,431,10,10
+fixed hint,k10-fixhint,2,energy,1699,427,10,10
+fixed hint,k10-fixhint,3,energy,1825,469,10,10
+fixed hint,k10-fixhint,4,energy,1839,416,10,10
+fixed hint,k10-fixhint,5,energy,1563,404,10,10
+fixed hint,k10-fixhint,6,energy,2020,430,10,10
+fixed hint,k10-fixhint,7,energy,1364,450,10,10
+fixed hint,k10-fixhint,8,energy,1869,416,10,10
+fixed hint,k10-fixhint,9,energy,1488,470,10,10
+fixed hint,k10-fixhint,10,energy,1303,470,10,10
+fixed hint,k10-fixhint,11,materials,1513,444,10,10
+fixed hint,k10-fixhint,12,materials,1307,490,10,10
+fixed hint,k10-fixhint,13,materials,1544,476,10,10
+fixed hint,k10-fixhint,14,materials,1737,436,10,10
+fixed hint,k10-fixhint,15,materials,1756,455,10,10
+fixed hint,k10-fixhint,16,materials,1609,478,10,10
+fixed hint,k10-fixhint,17,materials,1722,543,10,10
+fixed hint,k10-fixhint,18,materials,1274,456,10,10
+fixed hint,k10-fixhint,19,materials,1677,424,10,10
+fixed hint,k10-fixhint,20,materials,1653,467,10,10
+fixed hint,k10-fixhint,21,industrials,1698,531,10,10
+fixed hint,k10-fixhint,22,industrials,1679,608,10,10
+fixed hint,k10-fixhint,23,industrials,1452,500,10,10
+fixed hint,k10-fixhint,24,industrials,1652,474,10,10
+fixed hint,k10-fixhint,25,industrials,1675,497,10,10
+fixed hint,k10-fixhint,26,industrials,1725,524,10,10
+fixed hint,k10-fixhint,27,industrials,2089,541,10,10
+fixed hint,k10-fixhint,28,industrials,1639,447,10,10
+fixed hint,k10-fixhint,29,industrials,1626,538,10,10
+fixed hint,k10-fixhint,30,industrials,1679,666,10,10
+fixed hint,k10-fixhint,31,consumer discretionary,1825,567,10,10
+fixed hint,k10-fixhint,32,consumer discretionary,1936,534,10,10
+fixed hint,k10-fixhint,33,consumer discretionary,1337,485,10,10
+fixed hint,k10-fixhint,34,consumer discretionary,1247,457,10,10
+fixed hint,k10-fixhint,35,consumer discretionary,1359,449,10,10
+fixed hint,k10-fixhint,36,consumer discretionary,1114,402,10,10
+fixed hint,k10-fixhint,37,consumer discretionary,1389,509,10,10
+fixed hint,k10-fixhint,38,consumer discretionary,1284,487,10,10
+fixed hint,k10-fixhint,39,consumer discretionary,1830,513,10,10
+fixed hint,k10-fixhint,40,consumer discretionary,1393,429,10,10
+fixed hint,k10-fixhint,41,consumer staples,1383,463,10,10
+fixed hint,k10-fixhint,42,consumer staples,1409,471,10,10
+fixed hint,k10-fixhint,43,consumer staples,1432,391,10,10
+fixed hint,k10-fixhint,44,consumer staples,1962,415,10,10
+fixed hint,k10-fixhint,45,consumer staples,1453,429,10,10
+fixed hint,k10-fixhint,46,consumer staples,1657,527,10,10
+fixed hint,k10-fixhint,47,consumer staples,1672,461,10,10
+fixed hint,k10-fixhint,48,consumer staples,1317,438,10,10
+fixed hint,k10-fixhint,49,consumer staples,1750,461,10,10
+fixed hint,k10-fixhint,50,consumer staples,1419,357,10,10
+fixed hint,k10-fixhint,51,health care,1321,404,10,10
+fixed hint,k10-fixhint,52,health care,1795,412,10,10
+fixed hint,k10-fixhint,53,health care,1756,371,10,10
+fixed hint,k10-fixhint,54,health care,1867,424,10,10
+fixed hint,k10-fixhint,55,health care,1535,461,10,10
+fixed hint,k10-fixhint,56,health care,1967,472,10,10
+fixed hint,k10-fixhint,57,health care,1367,438,10,10
+fixed hint,k10-fixhint,58,health care,1660,459,10,10
+fixed hint,k10-fixhint,59,health care,1458,429,10,10
+fixed hint,k10-fixhint,60,health care,1673,412,10,10
+fixed hint,k10-fixhint,61,financials,1334,375,10,10
+fixed hint,k10-fixhint,62,financials,1595,373,10,10
+fixed hint,k10-fixhint,63,financials,1574,345,10,10
+fixed hint,k10-fixhint,64,financials,1395,404,10,10
+fixed hint,k10-fixhint,65,financials,1741,369,10,10
+fixed hint,k10-fixhint,66,financials,1534,530,10,10
+fixed hint,k10-fixhint,67,financials,1560,406,10,10
+fixed hint,k10-fixhint,68,financials,1260,410,10,10
+fixed hint,k10-fixhint,69,financials,1415,506,10,10
+fixed hint,k10-fixhint,70,financials,1415,420,10,10
+fixed hint,k10-fixhint,71,information technology,1356,407,10,10
+fixed hint,k10-fixhint,72,information technology,1480,460,10,10
+fixed hint,k10-fixhint,73,information technology,1161,458,10,10
+fixed hint,k10-fixhint,74,information technology,1423,487,10,10
+fixed hint,k10-fixhint,75,information technology,1264,404,10,10
+fixed hint,k10-fixhint,76,information technology,1137,425,10,10
+fixed hint,k10-fixhint,77,information technology,1177,381,10,10
+fixed hint,k10-fixhint,78,information technology,1047,366,10,10
+fixed hint,k10-fixhint,79,information technology,1075,524,10,10
+fixed hint,k10-fixhint,80,information technology,1496,432,10,10
+fixed hint,k10-fixhint,81,communication services,2027,429,10,10
+fixed hint,k10-fixhint,82,communication services,1958,452,10,10
+fixed hint,k10-fixhint,83,communication services,1747,454,10,10
+fixed hint,k10-fixhint,84,communication services,1668,435,10,10
+fixed hint,k10-fixhint,85,communication services,1383,390,10,10
+fixed hint,k10-fixhint,86,communication services,1514,466,10,10
+fixed hint,k10-fixhint,87,communication services,2068,448,10,10
+fixed hint,k10-fixhint,88,communication services,1134,416,10,10
+fixed hint,k10-fixhint,89,communication services,1245,373,10,10
+fixed hint,k10-fixhint,90,communication services,1474,428,10,10
+fixed hint,k10-fixhint,91,utilities,1836,431,10,10
+fixed hint,k10-fixhint,92,utilities,1714,463,10,10
+fixed hint,k10-fixhint,93,utilities,1822,436,10,10
+fixed hint,k10-fixhint,94,utilities,1788,444,10,10
+fixed hint,k10-fixhint,95,utilities,1810,430,10,10
+fixed hint,k10-fixhint,96,utilities,1712,460,10,10
+fixed hint,k10-fixhint,97,utilities,1595,495,10,10
+fixed hint,k10-fixhint,98,utilities,1669,511,10,10
+fixed hint,k10-fixhint,99,utilities,1463,556,10,10
+fixed hint,k10-fixhint,100,utilities,1392,457,10,10
+fixed hint,k10-fixhint,101,real estate,2186,496,10,10
+fixed hint,k10-fixhint,102,real estate,2110,504,10,10
+fixed hint,k10-fixhint,103,real estate,2496,393,10,10
+fixed hint,k10-fixhint,104,real estate,2680,485,10,10
+fixed hint,k10-fixhint,105,real estate,1823,430,10,10
+fixed hint,k10-fixhint,106,real estate,2680,483,10,10
+fixed hint,k10-fixhint,107,real estate,2019,436,10,10
+fixed hint,k10-fixhint,108,real estate,2538,456,10,10
+fixed hint,k10-fixhint,109,real estate,2063,435,10,10
+fixed hint,k10-fixhint,110,real estate,2200,513,10,10
+threshold (ratio) without identity,t33-noid,1,energy,1365,619,10,10
+threshold (ratio) without identity,t33-noid,2,energy,1699,496,10,10
+threshold (ratio) without identity,t33-noid,3,energy,1825,389,10,10
+threshold (ratio) without identity,t33-noid,4,energy,1839,634,10,10
+threshold (ratio) without identity,t33-noid,5,energy,1563,541,10,10
+threshold (ratio) without identity,t33-noid,6,energy,2020,504,10,10
+threshold (ratio) without identity,t33-noid,7,energy,1364,929,10,10
+threshold (ratio) without identity,t33-noid,8,energy,1869,292,10,10
+threshold (ratio) without identity,t33-noid,9,energy,1488,513,10,10
+threshold (ratio) without identity,t33-noid,10,energy,1303,570,10,10
+threshold (ratio) without identity,t33-noid,11,materials,1513,442,10,10
+threshold (ratio) without identity,t33-noid,12,materials,1307,351,10,10
+threshold (ratio) without identity,t33-noid,13,materials,1544,392,10,10
+threshold (ratio) without identity,t33-noid,14,materials,1737,299,10,10
+threshold (ratio) without identity,t33-noid,15,materials,1756,406,10,10
+threshold (ratio) without identity,t33-noid,16,materials,1609,362,10,10
+threshold (ratio) without identity,t33-noid,17,materials,1722,302,10,10
+threshold (ratio) without identity,t33-noid,18,materials,1274,427,10,10
+threshold (ratio) without identity,t33-noid,19,materials,1677,496,10,10
+threshold (ratio) without identity,t33-noid,20,materials,1653,667,10,9
+threshold (ratio) without identity,t33-noid,21,industrials,1698,666,10,10
+threshold (ratio) without identity,t33-noid,22,industrials,1679,758,10,10
+threshold (ratio) without identity,t33-noid,23,industrials,1452,378,10,10
+threshold (ratio) without identity,t33-noid,24,industrials,1652,389,10,10
+threshold (ratio) without identity,t33-noid,25,industrials,1675,344,10,10
+threshold (ratio) without identity,t33-noid,26,industrials,1725,714,10,9
+threshold (ratio) without identity,t33-noid,27,industrials,2089,479,10,10
+threshold (ratio) without identity,t33-noid,28,industrials,1639,304,10,10
+threshold (ratio) without identity,t33-noid,29,industrials,1626,487,10,10
+threshold (ratio) without identity,t33-noid,30,industrials,1679,585,10,10
+threshold (ratio) without identity,t33-noid,31,consumer discretionary,1825,868,10,10
+threshold (ratio) without identity,t33-noid,32,consumer discretionary,1936,495,10,9
+threshold (ratio) without identity,t33-noid,33,consumer discretionary,1337,948,10,10
+threshold (ratio) without identity,t33-noid,34,consumer discretionary,1247,682,10,10
+threshold (ratio) without identity,t33-noid,35,consumer discretionary,1359,496,10,10
+threshold (ratio) without identity,t33-noid,36,consumer discretionary,1114,585,10,10
+threshold (ratio) without identity,t33-noid,37,consumer discretionary,1389,585,10,10
+threshold (ratio) without identity,t33-noid,38,consumer discretionary,1284,707,10,10
+threshold (ratio) without identity,t33-noid,39,consumer discretionary,1830,495,10,10
+threshold (ratio) without identity,t33-noid,40,consumer discretionary,1393,424,10,10
+threshold (ratio) without identity,t33-noid,41,consumer staples,1383,159,10,8
+threshold (ratio) without identity,t33-noid,42,consumer staples,1409,459,10,10
+threshold (ratio) without identity,t33-noid,43,consumer staples,1432,316,10,10
+threshold (ratio) without identity,t33-noid,44,consumer staples,1962,646,10,10
+threshold (ratio) without identity,t33-noid,45,consumer staples,1453,464,10,10
+threshold (ratio) without identity,t33-noid,46,consumer staples,1657,451,10,10
+threshold (ratio) without identity,t33-noid,47,consumer staples,1672,418,10,10
+threshold (ratio) without identity,t33-noid,48,consumer staples,1317,592,10,10
+threshold (ratio) without identity,t33-noid,49,consumer staples,1750,848,10,10
+threshold (ratio) without identity,t33-noid,50,consumer staples,1419,471,10,10
+threshold (ratio) without identity,t33-noid,51,health care,1321,337,10,10
+threshold (ratio) without identity,t33-noid,52,health care,1795,637,10,10
+threshold (ratio) without identity,t33-noid,53,health care,1756,536,10,10
+threshold (ratio) without identity,t33-noid,54,health care,1867,304,10,10
+threshold (ratio) without identity,t33-noid,55,health care,1535,425,10,10
+threshold (ratio) without identity,t33-noid,56,health care,1967,196,10,10
+threshold (ratio) without identity,t33-noid,57,health care,1367,388,10,10
+threshold (ratio) without identity,t33-noid,58,health care,1660,440,10,10
+threshold (ratio) without identity,t33-noid,59,health care,1458,417,10,10
+threshold (ratio) without identity,t33-noid,60,health care,1673,636,10,10
+threshold (ratio) without identity,t33-noid,61,financials,1334,641,10,10
+threshold (ratio) without identity,t33-noid,62,financials,1595,230,10,10
+threshold (ratio) without identity,t33-noid,63,financials,1574,551,10,10
+threshold (ratio) without identity,t33-noid,64,financials,1395,434,10,10
+threshold (ratio) without identity,t33-noid,65,financials,1741,567,10,10
+threshold (ratio) without identity,t33-noid,66,financials,1534,308,10,10
+threshold (ratio) without identity,t33-noid,67,financials,1560,403,10,10
+threshold (ratio) without identity,t33-noid,68,financials,1260,457,10,10
+threshold (ratio) without identity,t33-noid,69,financials,1415,890,10,10
+threshold (ratio) without identity,t33-noid,70,financials,1415,772,10,10
+threshold (ratio) without identity,t33-noid,71,information technology,1356,555,10,9
+threshold (ratio) without identity,t33-noid,72,information technology,1480,470,10,10
+threshold (ratio) without identity,t33-noid,73,information technology,1161,461,10,10
+threshold (ratio) without identity,t33-noid,74,information technology,1423,332,10,10
+threshold (ratio) without identity,t33-noid,75,information technology,1264,525,10,10
+threshold (ratio) without identity,t33-noid,76,information technology,1137,629,10,10
+threshold (ratio) without identity,t33-noid,77,information technology,1177,389,10,10
+threshold (ratio) without identity,t33-noid,78,information technology,1047,237,10,10
+threshold (ratio) without identity,t33-noid,79,information technology,1075,473,10,10
+threshold (ratio) without identity,t33-noid,80,information technology,1496,605,10,10
+threshold (ratio) without identity,t33-noid,81,communication services,2027,1102,10,10
+threshold (ratio) without identity,t33-noid,82,communication services,1958,382,10,10
+threshold (ratio) without identity,t33-noid,83,communication services,1747,399,10,10
+threshold (ratio) without identity,t33-noid,84,communication services,1668,641,10,10
+threshold (ratio) without identity,t33-noid,85,communication services,1383,694,10,10
+threshold (ratio) without identity,t33-noid,86,communication services,1514,446,10,9
+threshold (ratio) without identity,t33-noid,87,communication services,2068,365,10,10
+threshold (ratio) without identity,t33-noid,88,communication services,1134,463,10,10
+threshold (ratio) without identity,t33-noid,89,communication services,1245,474,10,10
+threshold (ratio) without identity,t33-noid,90,communication services,1474,487,10,10
+threshold (ratio) without identity,t33-noid,91,utilities,1836,618,10,10
+threshold (ratio) without identity,t33-noid,92,utilities,1714,281,10,10
+threshold (ratio) without identity,t33-noid,93,utilities,1822,441,10,10
+threshold (ratio) without identity,t33-noid,94,utilities,1788,592,10,10
+threshold (ratio) without identity,t33-noid,95,utilities,1810,912,10,10
+threshold (ratio) without identity,t33-noid,96,utilities,1712,461,10,10
+threshold (ratio) without identity,t33-noid,97,utilities,1595,423,10,10
+threshold (ratio) without identity,t33-noid,98,utilities,1669,333,10,10
+threshold (ratio) without identity,t33-noid,99,utilities,1463,537,10,10
+threshold (ratio) without identity,t33-noid,100,utilities,1392,699,10,10
+threshold (ratio) without identity,t33-noid,101,real estate,2186,428,10,8
+threshold (ratio) without identity,t33-noid,102,real estate,2110,588,10,10
+threshold (ratio) without identity,t33-noid,103,real estate,2496,229,10,10
+threshold (ratio) without identity,t33-noid,104,real estate,2680,882,10,10
+threshold (ratio) without identity,t33-noid,105,real estate,1823,438,10,10
+threshold (ratio) without identity,t33-noid,106,real estate,2680,808,10,10
+threshold (ratio) without identity,t33-noid,107,real estate,2019,552,10,9
+threshold (ratio) without identity,t33-noid,108,real estate,2538,502,10,10
+threshold (ratio) without identity,t33-noid,109,real estate,2063,190,10,8
+threshold (ratio) without identity,t33-noid,110,real estate,2200,1028,10,10
+threshold (absolute) without identity,abs0p016-noid,1,energy,1365,489,10,10
+threshold (absolute) without identity,abs0p016-noid,2,energy,1699,215,10,9
+threshold (absolute) without identity,abs0p016-noid,3,energy,1825,460,10,10
+threshold (absolute) without identity,abs0p016-noid,4,energy,1839,298,10,10
+threshold (absolute) without identity,abs0p016-noid,5,energy,1563,603,10,10
+threshold (absolute) without identity,abs0p016-noid,6,energy,2020,677,10,10
+threshold (absolute) without identity,abs0p016-noid,7,energy,1364,884,10,10
+threshold (absolute) without identity,abs0p016-noid,8,energy,1869,679,10,10
+threshold (absolute) without identity,abs0p016-noid,9,energy,1488,316,10,10
+threshold (absolute) without identity,abs0p016-noid,10,energy,1303,614,10,10
+threshold (absolute) without identity,abs0p016-noid,11,materials,1513,533,10,10
+threshold (absolute) without identity,abs0p016-noid,12,materials,1307,616,10,10
+threshold (absolute) without identity,abs0p016-noid,13,materials,1544,567,10,10
+threshold (absolute) without identity,abs0p016-noid,14,materials,1737,428,10,10
+threshold (absolute) without identity,abs0p016-noid,15,materials,1756,397,10,10
+threshold (absolute) without identity,abs0p016-noid,16,materials,1609,565,10,10
+threshold (absolute) without identity,abs0p016-noid,17,materials,1722,450,10,10
+threshold (absolute) without identity,abs0p016-noid,18,materials,1274,555,10,10
+threshold (absolute) without identity,abs0p016-noid,19,materials,1677,451,10,10
+threshold (absolute) without identity,abs0p016-noid,20,materials,1653,379,10,10
+threshold (absolute) without identity,abs0p016-noid,21,industrials,1698,242,10,10
+threshold (absolute) without identity,abs0p016-noid,22,industrials,1679,436,10,9
+threshold (absolute) without identity,abs0p016-noid,23,industrials,1452,585,10,10
+threshold (absolute) without identity,abs0p016-noid,24,industrials,1652,693,10,10
+threshold (absolute) without identity,abs0p016-noid,25,industrials,1675,445,10,10
+threshold (absolute) without identity,abs0p016-noid,26,industrials,1725,461,10,10
+threshold (absolute) without identity,abs0p016-noid,27,industrials,2089,635,10,10
+threshold (absolute) without identity,abs0p016-noid,28,industrials,1639,375,10,10
+threshold (absolute) without identity,abs0p016-noid,29,industrials,1626,465,10,10
+threshold (absolute) without identity,abs0p016-noid,30,industrials,1679,447,10,10
+threshold (absolute) without identity,abs0p016-noid,31,consumer discretionary,1825,683,10,10
+threshold (absolute) without identity,abs0p016-noid,32,consumer discretionary,1936,481,10,10
+threshold (absolute) without identity,abs0p016-noid,33,consumer discretionary,1337,360,10,9
+threshold (absolute) without identity,abs0p016-noid,34,consumer discretionary,1247,185,10,7
+threshold (absolute) without identity,abs0p016-noid,35,consumer discretionary,1359,742,10,10
+threshold (absolute) without identity,abs0p016-noid,36,consumer discretionary,1114,792,10,10
+threshold (absolute) without identity,abs0p016-noid,37,consumer discretionary,1389,737,10,10
+threshold (absolute) without identity,abs0p016-noid,38,consumer discretionary,1284,273,10,9
+threshold (absolute) without identity,abs0p016-noid,39,consumer discretionary,1830,291,10,10
+threshold (absolute) without identity,abs0p016-noid,40,consumer discretionary,1393,536,10,10
+threshold (absolute) without identity,abs0p016-noid,41,consumer staples,1383,661,10,10
+threshold (absolute) without identity,abs0p016-noid,42,consumer staples,1409,955,10,10
+threshold (absolute) without identity,abs0p016-noid,43,consumer staples,1432,403,10,10
+threshold (absolute) without identity,abs0p016-noid,44,consumer staples,1962,582,10,10
+threshold (absolute) without identity,abs0p016-noid,45,consumer staples,1453,605,10,10
+threshold (absolute) without identity,abs0p016-noid,46,consumer staples,1657,410,10,10
+threshold (absolute) without identity,abs0p016-noid,47,consumer staples,1672,475,10,10
+threshold (absolute) without identity,abs0p016-noid,48,consumer staples,1317,328,10,9
+threshold (absolute) without identity,abs0p016-noid,49,consumer staples,1750,475,10,10
+threshold (absolute) without identity,abs0p016-noid,50,consumer staples,1419,572,10,10
+threshold (absolute) without identity,abs0p016-noid,51,health care,1321,533,10,10
+threshold (absolute) without identity,abs0p016-noid,52,health care,1795,329,10,10
+threshold (absolute) without identity,abs0p016-noid,53,health care,1756,383,10,10
+threshold (absolute) without identity,abs0p016-noid,54,health care,1867,582,10,10
+threshold (absolute) without identity,abs0p016-noid,55,health care,1535,669,10,10
+threshold (absolute) without identity,abs0p016-noid,56,health care,1967,511,10,10
+threshold (absolute) without identity,abs0p016-noid,57,health care,1367,467,10,10
+threshold (absolute) without identity,abs0p016-noid,58,health care,1660,275,10,10
+threshold (absolute) without identity,abs0p016-noid,59,health care,1458,493,10,10
+threshold (absolute) without identity,abs0p016-noid,60,health care,1673,929,10,10
+threshold (absolute) without identity,abs0p016-noid,61,financials,1334,774,10,10
+threshold (absolute) without identity,abs0p016-noid,62,financials,1595,371,10,10
+threshold (absolute) without identity,abs0p016-noid,63,financials,1574,762,10,10
+threshold (absolute) without identity,abs0p016-noid,64,financials,1395,546,10,10
+threshold (absolute) without identity,abs0p016-noid,65,financials,1741,767,10,10
+threshold (absolute) without identity,abs0p016-noid,66,financials,1534,507,10,10
+threshold (absolute) without identity,abs0p016-noid,67,financials,1560,737,10,10
+threshold (absolute) without identity,abs0p016-noid,68,financials,1260,622,10,10
+threshold (absolute) without identity,abs0p016-noid,69,financials,1415,498,10,10
+threshold (absolute) without identity,abs0p016-noid,70,financials,1415,740,10,10
+threshold (absolute) without identity,abs0p016-noid,71,information technology,1356,195,10,9
+threshold (absolute) without identity,abs0p016-noid,72,information technology,1480,478,10,10
+threshold (absolute) without identity,abs0p016-noid,73,information technology,1161,502,10,10
+threshold (absolute) without identity,abs0p016-noid,74,information technology,1423,649,10,10
+threshold (absolute) without identity,abs0p016-noid,75,information technology,1264,423,10,10
+threshold (absolute) without identity,abs0p016-noid,76,information technology,1137,577,10,10
+threshold (absolute) without identity,abs0p016-noid,77,information technology,1177,114,10,10
+threshold (absolute) without identity,abs0p016-noid,78,information technology,1047,654,10,10
+threshold (absolute) without identity,abs0p016-noid,79,information technology,1075,473,10,10
+threshold (absolute) without identity,abs0p016-noid,80,information technology,1496,503,10,10
+threshold (absolute) without identity,abs0p016-noid,81,communication services,2027,178,10,7
+threshold (absolute) without identity,abs0p016-noid,82,communication services,1958,473,10,10
+threshold (absolute) without identity,abs0p016-noid,83,communication services,1747,638,10,10
+threshold (absolute) without identity,abs0p016-noid,84,communication services,1668,172,10,8
+threshold (absolute) without identity,abs0p016-noid,85,communication services,1383,790,10,10
+threshold (absolute) without identity,abs0p016-noid,86,communication services,1514,306,10,9
+threshold (absolute) without identity,abs0p016-noid,87,communication services,2068,510,10,10
+threshold (absolute) without identity,abs0p016-noid,88,communication services,1134,565,10,10
+threshold (absolute) without identity,abs0p016-noid,89,communication services,1245,496,10,10
+threshold (absolute) without identity,abs0p016-noid,90,communication services,1474,693,10,10
+threshold (absolute) without identity,abs0p016-noid,91,utilities,1836,693,10,10
+threshold (absolute) without identity,abs0p016-noid,92,utilities,1714,584,10,10
+threshold (absolute) without identity,abs0p016-noid,93,utilities,1822,581,10,10
+threshold (absolute) without identity,abs0p016-noid,94,utilities,1788,230,10,10
+threshold (absolute) without identity,abs0p016-noid,95,utilities,1810,449,10,10
+threshold (absolute) without identity,abs0p016-noid,96,utilities,1712,578,10,10
+threshold (absolute) without identity,abs0p016-noid,97,utilities,1595,579,10,10
+threshold (absolute) without identity,abs0p016-noid,98,utilities,1669,578,10,10
+threshold (absolute) without identity,abs0p016-noid,99,utilities,1463,636,10,10
+threshold (absolute) without identity,abs0p016-noid,100,utilities,1392,448,10,10
+threshold (absolute) without identity,abs0p016-noid,101,real estate,2186,619,10,10
+threshold (absolute) without identity,abs0p016-noid,102,real estate,2110,543,10,10
+threshold (absolute) without identity,abs0p016-noid,103,real estate,2496,269,10,10
+threshold (absolute) without identity,abs0p016-noid,104,real estate,2680,508,10,10
+threshold (absolute) without identity,abs0p016-noid,105,real estate,1823,517,10,10
+threshold (absolute) without identity,abs0p016-noid,106,real estate,2680,367,10,10
+threshold (absolute) without identity,abs0p016-noid,107,real estate,2019,981,10,10
+threshold (absolute) without identity,abs0p016-noid,108,real estate,2538,781,10,10
+threshold (absolute) without identity,abs0p016-noid,109,real estate,2063,359,10,10
+threshold (absolute) without identity,abs0p016-noid,110,real estate,2200,314,10,9

@@ -1,0 +1,33 @@
+SOCBench-D: correct recall at equal budget
+cell: recall / correct recall strict / lenient   (runs with stored code)
+
+condition                   instance 1              instance 2              instance 3              instance 4              instance 5                     all
+raw k=10         0.576/0.570/0.576 (1)   0.621/0.618/0.619 (1)   0.627/0.627/0.627 (1)   0.610/0.610/0.610 (1)   0.631/0.626/0.626 (1)       0.613/0.610/0.612
+rule             0.704/0.700/0.704 (1)   0.760/0.755/0.759 (3)   0.744/0.744/0.744 (3)   0.745/0.745/0.745 (3)   0.723/0.717/0.718 (3)       0.735/0.732/0.734
+raw k=20         0.731/0.725/0.731 (1)   0.761/0.755/0.759 (3)   0.761/0.758/0.760 (3)   0.767/0.767/0.767 (3)   0.748/0.741/0.741 (3)       0.754/0.749/0.752
+AttentionRAG     0.775/0.632/0.644 (1)   0.739/0.618/0.625 (3)   0.733/0.631/0.635 (3)   0.758/0.614/0.614 (3)   0.783/0.630/0.633 (3)       0.758/0.625/0.630
+fixed hint       0.825/0.626/0.636 (1)   0.789/0.648/0.649 (3)   0.791/0.644/0.647 (3)   0.833/0.661/0.661 (3)   0.831/0.645/0.648 (3)       0.814/0.645/0.648
+identity         0.772/0.568/0.575 (1)   0.821/0.679/0.681 (3)   0.783/0.632/0.635 (3)   0.845/0.663/0.664 (3)   0.857/0.648/0.649 (3)       0.816/0.638/0.641
+no context       0.152/0.131/0.133 (1)   0.187/0.171/0.171 (1)   0.190/0.169/0.169 (1)   0.174/0.169/0.169 (1)   0.195/0.160/0.160 (1)       0.179/0.160/0.160
+
+share of found endpoints that are called correctly (strict / lenient)
+  raw k=10      0.995 / 0.998
+  rule          0.996 / 0.998
+  raw k=20      0.994 / 0.997
+  AttentionRAG  0.825 / 0.832
+  fixed hint    0.793 / 0.797
+  identity      0.782 / 0.786
+  no context    0.892 / 0.894
+
+Paired comparisons of strict correct recall (all queries; exploratory, Holm over these)
+comparison                      mean A  mean B  better   worse   p (Holm)  higher in
+rule vs raw k=10                 0.732   0.610     279      34   2.45e-31        5/5  *
+raw k=20 vs raw k=10             0.749   0.610     309      48   4.75e-30        5/5  *
+AttentionRAG vs raw k=10         0.625   0.610     234     159   1.69e-01        5/5
+fixed hint vs raw k=10           0.645   0.610     241     162   2.19e-02        5/5  *
+identity vs raw k=10             0.638   0.610     239     169   4.66e-02        4/5  *
+AttentionRAG vs rule             0.625   0.732     109     235   7.27e-14        0/5  *
+fixed hint vs rule               0.645   0.732     135     223   2.53e-09        0/5  *
+identity vs rule                 0.638   0.732     141     239   4.49e-09        0/5  *
+raw k=20 vs rule                 0.749   0.732     133      65   1.74e-02        5/5  *
+* significant after Holm (alpha = 0.05) | higher in: instances where A's mean exceeds B's

@@ -1,0 +1,88 @@
+=== 1. query/hint pairs (example for Section 4.2)
+type: list entries: 110
+{"queryset": "energy", "query": "Retrieve the status and performance metrics of all monitored energy equipment, access active alerts for any system performance issues, analyze the impact of weather conditions on electricity demand between specific dates, configure new alert thresholds for unusual energy generation patterns in specific sectors, and submit the integration status of renewable energy sources such as solar or wind into the energy grid.", "hint": "Retrieve the status and performancemetricsofallmonitoredenergyequipment,accessactivealertsforanysystemperformanceissues,analyzetheimpacto
+{"queryset": "energy", "query": "Submit data from smart meters installed in the facility to monitor energy usage trends, retrieve predictive maintenance analysis summaries for identifying potential issues or inefficiencies, access carbon emissions data specific to the industry to compare with targeted goals, check the operational status of monitored resources within the facility for any performance issues, and provide feedback on inaccuracies or improvements for a previously generated environmental report.", "hint": "Data is submitted from smart meters in the facility to monitor energy usage t
+{"queryset": "energy", "query": "Assess the energy efficiency of specific industrial equipment by retrieving detailed energy consumption patterns, calibrating sensors for accurate data collection, collecting real-time energy data, predicting future electricity demand using historical trends, uploading smart meter data for enhanced monitoring, configuring alerts for abnormal energy usage scenarios, and generating a monthly energy performance report for comprehensive insights.", "hint": "Energy efficiency assessment involves retrieving detailed energy consumption patterns, calibrating sensors fo
+{"queryset": "energy", "query": "Evaluate and plan a maintenance schedule for all facilities, analyze the energy efficiency of industrial equipment by submitting relevant usage details, and provide feedback on the accuracy of generated maintenance reports or suggest improvements where applicable.", "hint": "Evaluate and plan a maintenance schedule for all facilities, analyze the energy efficiency of industrial equipment, submit relevant usage details, provide feedback on the accuracy of generated maintenance reports, suggest improvements", "query_words": 36, "hint_words": 31, "ratio": 0.861111
+{"queryset": "energy", "query": "Analyze the financial incentives available for a specific industry, download a daily energy report for operational insights, evaluate how weather conditions impacted energy demand within a selected date range, submit recent sensor data for precise monitoring, and retrieve the current grid balance status to assess stability in real-time.", "hint": "Financial incentives are available, daily energy reports can be downloaded, weather impacts on demand can be evaluated, sensor data can be submitted for monitoring, and grid balance status can be retrieved for assessm
+{"queryset": "energy", "query": "Optimize energy usage in a manufacturing facility by submitting historical energy consumption patterns for analysis, forecast future energy requirements for the manufacturing sector, configure alerts for exceeding predefined energy usage thresholds via email, and enroll the facility's staff in a training program focused on sustainable energy practices.", "hint": "Optimizing energy usage involves analyzing historical data, forecasting future needs, setting up alerts, and implementing staff training programs.", "query_words": 47, "hint_words": 18, "ratio": 0.3829
+
+=== 2. pruning time with anchor token vs. without (instance 1, k=40)
+data/logs/e2e/socbenchd_1/prepare_k40_anchor.txt: total time: 63.5 min
+data/logs/e2e/socbenchd_1/prepare_k40_fixhint_anchor.txt: total time: 32.0 min
+data/logs/e2e/socbenchd_2/prepare_k40_attention.txt: total time: 38.6 min
+data/logs/e2e/socbenchd_3/prepare_k40_attention.txt: total time: 34.2 min
+data/logs/e2e/socbenchd_4/prepare_k40_attention.txt: total time: 32.6 min
+data/logs/e2e/socbenchd_5/prepare_k40_attention.txt: total time: 33.9 min
+data/logs/e2e/socbenchd_2/prepare_k40_fixhint.txt: total time: 20.1 min
+data/logs/e2e/socbenchd_3/prepare_k40_fixhint.txt: total time: 19.7 min
+data/logs/e2e/socbenchd_4/prepare_k40_fixhint.txt: total time: 19.2 min
+data/logs/e2e/socbenchd_5/prepare_k40_fixhint.txt: total time: 19.9 min
+
+=== 3. queries that exhaust their source (depth = source k), per instance
+instance 1: attention40: 3/110, attention40-fixhint: 30/110, identity: 20/110, reqschema: 0/110, raw20: 110/110
+instance 2: attention40: 3/110, attention40-fixhint: 30/110, identity: 20/110, reqschema: 0/110, raw20: 110/110
+instance 3: attention40: 1/110, attention40-fixhint: 22/110, identity: 17/110, reqschema: 0/110, raw20: 110/110
+instance 4: attention40: 2/110, attention40-fixhint: 19/110, identity: 10/110, reqschema: 0/110, raw20: 110/110
+instance 5: attention40: 1/110, attention40-fixhint: 26/110, identity: 15/110, reqschema: 0/110, raw20: 110/110
+
+=== 4. which specs define GET /alerts
+../benchmark/socbenchd_1/01-energy/05-Energy Equipment Predictive Maintenance Service/openapi.json
+../benchmark/socbenchd_1/01-energy/02-Renewable Energy Production Data Service/openapi.json
+../benchmark/socbenchd_1/10-utilities/05-Customer Energy Usage Pattern Analysis/openapi.json
+../benchmark/socbenchd_1/08-information technology/02-Cybersecurity Threat Detection/openapi.json
+../benchmark/socbenchd_1/08-information technology/03-Cloud Resource Management/openapi.json
+../benchmark/socbenchd_1/06-health care/03-Pharmaceutical Inventory Monitoring Service/openapi.json
+../benchmark/socbenchd_1/06-health care/04-Patient Health Metrics Monitoring Service/openapi.json
+../benchmark/socbenchd_1/02-materials/04-Mining Operation Efficiency Analysis Service/openapi.json
+../benchmark/socbenchd_1/03-industrials/01-Machine Condition Monitoring Service/openapi.json
+../benchmark/socbenchd_5/01-energy/04-Energy Equipment Maintenance Scheduler/openapi.json
+../benchmark/socbenchd_5/07-financials/04-Credit Eligibility Checking System/openapi.json
+../benchmark/socbenchd_5/10-utilities/01-Renewable Energy Management and Optimization Service/openapi.json
+../benchmark/socbenchd_5/10-utilities/04-Water Resource Distribution Management Service/openapi.json
+../benchmark/socbenchd_5/10-utilities/03-Utility Infrastructure Maintenance Scheduling Service/openapi.json
+../benchmark/socbenchd_5/08-information technology/02-System Monitoring and Diagnostics Service/openapi.json
+../benchmark/socbenchd_5/06-health care/03-Medication Interaction Checker/openapi.json
+../benchmark/socbenchd_5/06-health care/04-Pharmacy Inventory Management System/openapi.json
+../benchmark/socbenchd_2/10-utilities/01-Smart Meter Data Aggregation Service/openapi.json
+../benchmark/socbenchd_2/10-utilities/05-Distributed Generation Optimization Tool/openapi.json
+../benchmark/socbenchd_2/08-information technology/04-IT Asset Management Service/openapi.json
+
+=== 5. tokenizer used for the token budget
+/Users/arda/dev/SOCBench/socbench-d/code/venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'validate_default' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'validate_default' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/Users/arda/dev/SOCBench/socbench-d/code/venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'validate_default' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'validate_default' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+o200k_base
+
+=== 6. blind spots of the checker
+Share of generated programs showing each blind spot
+
+                            n  (a) reused  (b) mutated  (c) ?query
+baseline       gpt-4o     110          1%           0%          4%
+attention+rule gpt-4o     110          0%           0%          3%
+identity       gpt-4o     110          0%           0%          1%
+reqschema      gpt-4o     110          2%           0%          3%
+baseline       luna       110          1%           2%          0%
+identity       luna       110          2%           4%          0%
+reqschema      luna       110          0%           3%          0%
+
+(d) endpoints colliding across the 5 specs of a sector: 13 of 537
+
+=== 7. early runs with recall 0.633 / 0.733 (number of queries)
+data/archive/restbench/05_scoring_fix_n10/codegen_tmdb_k10_t25_n10.txt:137:WITHOUT compression    recall 0.633   precision 0.817   exact 3/10   halluc 5   tokens 92949
+data/archive/restbench/05_scoring_fix_n10/codegen_tmdb_k10_t25_n10_PREFIX-BUG.txt:143:WITHOUT compression    recall 0.733   precision 0.950   exact 4/10   halluc 5   tokens 92949
+data/archive/restbench/05_scoring_fix_n10/codegen_tmdb_k10_topk_n10.txt:138:WITHOUT compression    recall 0.633   precision 0.817   exact 3/10   halluc 5   tokens 92949
+data/archive/restbench/02_layer_bands_n10/codegen_tmdb_k10_layer-deep_n10.txt:131:WITHOUT compression    recall 0.733   precision 1.000   exact 4/10   halluc 5   tokens 92949
+data/archive/restbench/02_layer_bands_n10/codegen_tmdb_k10_layer-all_n10.txt:142:WITHOUT compression    recall 0.633   precision 0.900   exact 3/10   halluc 5   tokens 92949
+
+=== 8. precision and F1 at equal budget (mean over the runs of each instance)
+condition                             inst 1                inst 2                inst 3                inst 4                inst 5
+                           R / P / F1 (runs)     R / P / F1 (runs)     R / P / F1 (runs)     R / P / F1 (runs)     R / P / F1 (runs)
+raw k=10               0.567/0.732/0.639 (3) 0.621/0.795/0.697 (3) 0.627/0.805/0.705 (3) 0.603/0.754/0.670 (3) 0.631/0.796/0.704 (3)
+reqschema              0.700/0.774/0.735 (3) 0.760/0.818/0.788 (3) 0.743/0.791/0.766 (3) 0.745/0.808/0.775 (3) 0.726/0.807/0.764 (3)
+raw20                  0.709/0.758/0.733 (3) 0.761/0.793/0.777 (3) 0.771/0.793/0.782 (3) 0.760/0.801/0.780 (3) 0.747/0.781/0.763 (3)
+attention40            0.756/0.744/0.750 (3) 0.746/0.738/0.741 (3) 0.742/0.729/0.735 (3) 0.748/0.747/0.748 (3) 0.788/0.800/0.794 (3)
+attention40-fixhint    0.788/0.754/0.771 (3) 0.788/0.770/0.779 (3) 0.796/0.757/0.776 (3) 0.834/0.811/0.823 (3) 0.831/0.818/0.825 (3)
+identity               0.772/0.739/0.755 (3) 0.821/0.788/0.804 (3) 0.796/0.749/0.772 (3) 0.842/0.810/0.826 (3) 0.856/0.829/0.842 (3)
+noctx                  0.154/0.373/0.218 (1) 0.190/0.441/0.265 (1) 0.190/0.455/0.268 (1) 0.174/0.434/0.248 (1) 0.195/0.447/0.272 (1)
