@@ -24,10 +24,10 @@ picked plausible neighbours (/movie/top_rated -> /movie/popular,
 
 This module segments on JSON structure instead, and retains the endpoint's
 identity by KEY rather than by a character prefix. A fixed prefix was tried
-first and does not work across benchmarks: SOCBench-D's top-level descriptions
-range from 142 to 370 chars, so a prefix long enough for all of them (350)
-made 52.7% of the text incompressible, capping the achievable ratio at ~1.9x.
-Matching on keys drops that floor to 27%.
+first and does not work across benchmarks: in the 550 endpoints of
+socbenchd_1, the identity ends between char 135 and 370, so a prefix long
+enough for all of them (350) made 53% of the text incompressible, capping the
+achievable ratio at ~1.9x. Matching on keys drops that floor to 29%.
 
 Sentence splitting remains as a fallback for non-JSON text.
 
@@ -168,7 +168,7 @@ def split_into_segments(text: str):
     # _segment_json marks every identity-keyed segment, but "responses" and
     # "parameters" carry their own nested "description" fields. Only the FIRST
     # occurrence of each key is the endpoint's own identity. Keeping the rest
-    # unconditionally raised the incompressible floor from 27% to 42% on
+    # unconditionally raised the incompressible floor from 29% to 42% on
     # SOCBench-D, and would take the selection job away from the attention
     # scores -- those nested descriptions are exactly what the method should
     # be choosing between.

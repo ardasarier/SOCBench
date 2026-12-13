@@ -68,9 +68,54 @@ Two deviations from the paper, both documented in the modules:
 - **Eq. 3 retains sentences**, which assumes prose. On minified OpenAPI JSON the
   sentence splitter cannot reach the endpoint's own identity at any k, so this
   implementation segments on JSON structure and always retains the identity
-  prefix.
+  (identity line, first `summary`, `description`, `operationId`), found by key.
 - **Eq. 2 sums over layers but never states how heads are combined.** This
   implementation averages heads within a layer first.
+
+## Evaluation (thesis, Chapter 6)
+
+All scripts run from `socbench-d/code/` with the venv active. Except for
+`run_codegen.py`, `run_e2e.py` and the two `.sh` drivers, none of them calls an
+API; they only read contexts, generated code and logs.
+
+```
+equal budget
+  make_budget_contexts.py   builds equal-budget contexts from a k=10 reference
+                            and a deeper pruned source (--raw-k 20: raw k=20)
+  make_noctx_contexts.py    condition without any retrieved context
+  run_e2e.py                unattended driver: contexts, budget files and three
+                            runs per condition for further benchmarks
+  run_anchor.sh             anchor-token variants at equal budget (instance 1)
+  run_noctx.sh              no-context condition on SOCBench-D and RestBench
+
+scoring and correctness
+  rescore_regex.py          rescores stored code with SOCBench-SC's endpoint regex
+  check_schema.py           static schema check: required fields, unknown keys,
+                            response reads
+  audit_checker.py          frequency of the checker's known blind spots
+  compare_checkers.py       check_schema.py vs. the SOCBench-SC extension
+  correct_recall.py         endpoints invoked with all required fields
+
+statistics
+  e2e_stats.py              recall per instance, Wilcoxon + Holm, correctness
+  variance_stats.py         run-to-run variance, stability across sectors
+  budget_stats.py           equal-budget statistics of instance 1
+  schema_significance.py    paired tests on the schema measures
+  compare_precision.py      precision of path+verb vs. identity / reference
+  body_selection.py         which part of the body a selection keeps
+  calibrate_threshold.py    scale of the raw attention for the threshold
+
+results and figures
+  export_results.py         all measurements -> data/results/*.csv
+  analysis/thesis_figures.ipynb
+                            every data figure of Chapter 6 from those CSVs
+                            -> data/results/figures/
+  validate_figures.py       cross-checks figure values against the logs
+  collect_todos.sh          collected log values for open thesis markers
+```
+
+Logs of every run are in `data/logs/` (equal-budget runs in `data/logs/e2e/`),
+contexts in `data/contexts/`, generated code in `data/generated/`.
 
 ## Not mine
 

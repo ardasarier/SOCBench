@@ -57,7 +57,7 @@ def load(path: str, arm: str) -> dict:
 
 def compare(name_a, a, name_b, b):
     keys = sorted(set(a) & set(b))
-    print(f"\n=== {name_a}  vs  {name_b}  ({len(keys)} gepaarte Queries) ===")
+    print(f"\n=== {name_a}  vs  {name_b}  ({len(keys)} paired queries) ===")
     print(f"{'':<22}{name_a:>12}{name_b:>12}")
     for metric in ("precision", "calls", "correct", "wrong"):
         ma = sum(a[k][metric] for k in keys) / len(keys)
