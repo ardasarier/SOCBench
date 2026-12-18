@@ -75,7 +75,7 @@ def estimate(**kw):
     return (raw / comp if comp else float("inf")), empty
 
 
-print(f"\nestimated CR without identity rule (target ~3.13x):")
+print("\nestimated CR without identity rule (target ~3.13x):")
 cr, e = estimate(k=10)
 print(f"   top-k=10 (reference)    CR {cr:5.2f}x   empty chunks {e}")
 print("   fixed thresholds, from the score percentiles:")

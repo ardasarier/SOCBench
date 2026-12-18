@@ -1,5 +1,5 @@
 """
-Task 1: compression at EQUAL TOKEN BUDGET instead of equal k.
+Compression at EQUAL TOKEN BUDGET instead of equal k (thesis, Section 6.2).
 
 So far every condition kept k=10 and measured what compression COSTS. The
 question that decides whether compression is worth anything is the reverse:

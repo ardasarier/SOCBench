@@ -43,7 +43,6 @@ import os
 import re
 import sys
 import warnings
-from collections import defaultdict
 
 warnings.filterwarnings("ignore")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -138,7 +137,7 @@ def parts():
 def export_queries():
     rows = []
     for suite, part in parts():
-        name, logdir = part[0], part[1]
+        name = part[0]
         for cond, label in BUDGET.items():
             for run, path in enumerate(log_paths(part, label), start=1):
                 if not os.path.exists(path):

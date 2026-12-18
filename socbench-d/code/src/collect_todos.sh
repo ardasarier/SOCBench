@@ -1,9 +1,8 @@
 #!/bin/sh
-# Collects the numbers for the open to-do markers in the thesis.
+# Collected the log values for the to-do markers of the thesis draft (all resolved).
 # Reads only existing logs and files; costs nothing.
 # Run from socbench-d/code/ (with the venv active):
 #   sh src/collect_todos.sh > data/logs/todo_answers.txt 2>&1
-# then send data/logs/todo_answers.txt.
 
 echo "=== 1. query/hint pairs (example for Section 4.2)"
 python3 - <<'PY'

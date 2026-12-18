@@ -41,7 +41,6 @@ import argparse
 import hashlib
 import json
 import os
-import sys
 import time
 from collections import defaultdict
 

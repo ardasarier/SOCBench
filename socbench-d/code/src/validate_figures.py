@@ -1,6 +1,6 @@
 """
-Validation of the numbers in structure_and_figures.pdf and of what the
-benchmarks actually measure. Reads only existing files; costs nothing.
+Validation of the figure values of the thesis against the logs, and of what
+the benchmarks actually measure. Reads only existing files; costs nothing.
 
 Checks, per SOCBench-D instance and equal-budget condition:
 
@@ -31,7 +31,6 @@ Run from socbench-d/code/ with the venv active:
 import json
 import os
 import re
-import statistics as st
 import sys
 import warnings
 from collections import defaultdict

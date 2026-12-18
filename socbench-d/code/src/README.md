@@ -3,6 +3,9 @@
 Adapting AttentionRAG (Fang et al., arXiv:2503.10720) to the SOCBench OpenAPI
 RAG pipeline. Bachelor's thesis, IAAS, University of Stuttgart.
 
+Installation, provenance (what is upstream and what is new) and how to
+reproduce the results: see `README-thesis.md` in the repository root.
+
 ## Running scripts
 
 ```bash
@@ -117,11 +120,12 @@ results and figures
 Logs of every run are in `data/logs/` (equal-budget runs in `data/logs/e2e/`),
 contexts in `data/contexts/`, generated code in `data/generated/`.
 
-## Not mine
+## Upstream code
 
-`evaluate.py` and `stats.py` are SOCBench's originals (unmodified).
-`benchmark/` and `socrag/` are the upstream pipeline.
+`evaluate.py`, `stats.py`, `benchmark/`, `socrag/` and `analysis/` (except
+`thesis_figures.ipynb`) are SOCBench's originals, unmodified. The complete
+list is in `README-thesis.md`.
 
-`socbenchsc` is installed editable (`pip install -e <path> --no-deps`) rather
-than copied — the `--no-deps` avoids its hard `pydantic == 2.11.7` pin
-downgrading the environment.
+`socbenchsc` is installed editable (`pip install -e ../../socbenchsc --no-deps`) rather
+than copied — the `--no-deps` keeps its hard `pydantic == 2.11.7` pin
+from conflicting with the environment (pip cannot resolve both in one step).

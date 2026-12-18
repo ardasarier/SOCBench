@@ -11,7 +11,7 @@ solution endpoints only), so differences come from how the code is
 analysed, not from what is counted. Agreement validates the measurement;
 disagreements show which analysis misses what.
 
-SOCBench-SC is imported from ../../socbench-sc/src unless SOCBENCHSC_SRC
+SOCBench-SC is imported from ../../socbenchsc/src unless SOCBENCHSC_SRC
 points elsewhere.
 
 Run from socbench-d/code/:
@@ -26,7 +26,7 @@ import re
 import sys
 from collections import Counter
 
-sys.path.insert(0, os.environ.get("SOCBENCHSC_SRC", "../../socbench-sc/src"))
+sys.path.insert(0, os.environ.get("SOCBENCHSC_SRC", "../../socbenchsc/src"))
 logging.disable(logging.WARNING)            # SOCBench-SC logs every unsupported construct
 
 import check_schema as ours                  # noqa: E402

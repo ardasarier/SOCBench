@@ -254,7 +254,7 @@ def evaluate(suite: str, parts: list):
     print(f"\n{suite}: required body fields / query parameters, unknown keys, pooled over all runs\n")
     output = suite == "RestBench"
     header = f"{'Condition':<14}" + "".join(f"{p[0]:>17}" for p in parts)
-    print(header + (f"   output: reads / r-unk per part" if output else ""))
+    print(header + ("   output: reads / r-unk per part" if output else ""))
     indices = {p[0]: load_indices(p, cs, load_benchmark) for p in parts}
     # the uncompressed reference: cached k=10 code, identical in every file
     rows = ([("raw k=10", "reqschema", "code_without")]

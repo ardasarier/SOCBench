@@ -2,7 +2,7 @@
 Verifies the environment is ready to work. Loads no models, makes no API calls.
 
 Run from socbench-d/code/:
-    python src/check_setup.py
+    python check_setup.py
 """
 import importlib.util
 import os
@@ -57,7 +57,7 @@ report(OK if (cwd / "data").is_dir() else WARN, "data/ exists")
 print("\n=== third-party packages ===")
 check_module("torch")
 check_module("transformers", {"dist": "transformers", "version": "4.47.1"})
-check_module("llama_index.core", {"dist": "llama-index-core", "version": "0.12.10"})
+check_module("llama_index.core", {"dist": "llama-index-core", "version": "0.12.52.post1"})
 check_module("llama_index.embeddings.huggingface")
 check_module("llama_index.vector_stores.faiss")
 check_module("faiss")
@@ -108,10 +108,8 @@ if data.is_dir():
     index = data / "restbench"
     report(OK if index.is_dir() else WARN, "FAISS index",
            "present" if index.is_dir() else "missing -- rebuilt on first retrieval run")
-    contexts = sorted(data.glob("*.json"))
+    contexts = sorted((data / "contexts").glob("*.json"))
     report(OK if contexts else WARN, f"prepared contexts ({len(contexts)} files)")
-    for path in contexts:
-        print(f"         {path.name}")
 
 print("\n" + "=" * 60)
 if problems:

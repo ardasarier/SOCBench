@@ -1,7 +1,3 @@
-/Users/arda/dev/SOCBench/socbench-d/code/venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'validate_default' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'validate_default' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
-  warnings.warn(
-/Users/arda/dev/SOCBench/socbench-d/code/venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'validate_default' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'validate_default' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
-  warnings.warn(
 ================================================================================================
 RestBench: recall at equal budget, mean over runs (per-query mean)
 
@@ -38,7 +34,7 @@ identity vs AttentionRAG                30          18   2.33e-01       2/2
 identity vs fixed hint                  32          24   4.68e-01       2/2
 * significant after Holm (alpha = 0.05) | higher in: parts in which A has the higher mean
 
-No context vs raw k=10 (separate planned test, not Holm-adjusted)
+no context vs raw k=10 (separate planned test, not Holm-adjusted)
   all        n=157  no context 0.806  raw k=10 0.671  better  49 worse  19  p = 9.37e-07
   spotify    n=57   no context 0.818  raw k=10 0.714  better  17 worse   7  p = 7.03e-03
   tmdb       n=100  no context 0.799  raw k=10 0.647  better  32 worse  12  p = 4.03e-05
@@ -81,6 +77,8 @@ AttentionRAG     1.00/0.57/0.26   nan/1.00/0.67      0 / nan    405 / 0.05
 fixed hint       1.00/0.58/0.27   nan/1.00/0.68      0 / nan    414 / 0.06
 identity         1.00/0.56/0.26   nan/1.00/0.67      0 / nan    415 / 0.05
 no context       1.00/0.49/0.29   nan/1.00/0.59      0 / nan    529 / 0.04
+AttnRAG anchor                -                -
+fixed+anchor                  -                -
 
 per cell: required body fields set / required query parameters set / unknown keys
 output: response keys read / share not in the response schema
